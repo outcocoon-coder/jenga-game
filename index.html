@@ -46,7 +46,8 @@ html.game-fullscreen .stage{height:max(340px,calc(100dvh - 172px))}
 .caution{color:#ffad94!important;font-size:12px!important}.connectButtons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.wideButton{width:100%;margin-top:5px}
 .guideModal{width:min(860px,calc(100vw - 28px));max-height:88dvh;overflow:auto}.guideModal h3{margin-top:24px;border-top:1px solid #3c4a60;padding-top:12px;color:var(--gold)}.guideModal li{padding:3px 0;color:#dbe6f4}.guideModal a{color:#9bc8ff}.guideModal ol,.guideModal ul{padding-left:21px}.guideModal pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111927;border:1px solid #3c4a60;border-radius:8px;padding:11px;font-size:12px}.guideModal textarea{width:100%;font-family:ui-monospace,monospace;font-size:11px;resize:vertical;white-space:pre;overflow:auto;margin-top:8px}.guideLinks{display:flex;flex-wrap:wrap;gap:12px}.flowStrip{display:flex;align-items:center;justify-content:space-between;gap:5px;background:#111b2a;border:1px solid #3c4a60;border-radius:10px;padding:12px;text-align:center}.flowStrip span{flex:1;font-weight:800;color:#e1ebf8}.flowStrip small{font-weight:500;font-size:11px;color:#a9b9cd}.flowStrip b{color:var(--gold)}
 #guideOverlay{z-index:35}#onlineOverlay{z-index:32}
-#kickSelect{background:#121c2a;color:#e6eef9;border:1px solid #40516a;border-radius:8px;padding:7px 9px;max-width:220px}
+#blockChoice,#kickSelect{background:#121c2a;color:#e6eef9;border:1px solid #40516a;border-radius:8px;padding:7px 9px;max-width:220px}
+.blockPicker{border-top:1px solid #40546e;padding-top:8px}.blockPicker label,.blockPicker small{font-size:12px;color:#becce0}.blockPicker select{min-width:135px;max-width:100%}.blockPicker small{flex-basis:auto}
 @media(max-width:800px){.onlineOptions{grid-template-columns:1fr}.onlineTop,.onlineMiddle{gap:7px}.onlinePanel{padding:10px}.onlineActions button{padding:6px 9px}}
 @media(max-width:480px){.flowStrip{padding:7px;gap:3px}.flowStrip span{font-size:12px}.flowStrip small{font-size:9px}.guideModal{padding:15px}.roomInfo strong{font-size:18px}.onlinePanel{gap:6px}.connectButtons{grid-template-columns:1fr}}
 html.game-fullscreen .onlinePanel~.layout{min-height:0}
@@ -138,6 +139,7 @@ THE SOFTWARE.
  <div class="onlineMiddle"><strong id="onlineStage" role="status"></strong><div class="onlineActions"><button id="startOnline" class="primary" hidden>게임 시작</button><button id="backLobby" hidden>대기실로</button><button id="reclaimHost" hidden>방장 제어권 가져오기</button></div></div>
  <div id="onlineOptions" class="onlineOptions" hidden><label for="onlinePenalty">최종 내기 (줄마다 1개)</label><textarea id="onlinePenalty" rows="2"></textarea><label class="onlineCheck"><input id="onlineRandom" type="checkbox" checked> 시작할 때 참가자 순번 랜덤 설정</label></div>
  <div id="kickWrap" class="onlineActions" hidden><select id="kickSelect" aria-label="제외할 참가자"></select><button id="kickPlayer">참가자 제외</button></div>
+ <div id="blockPicker" class="onlineActions blockPicker" hidden><label for="blockChoice">블록 선택 보조</label><select id="blockChoice" aria-label="선택할 블록"></select><button id="pullChoice" class="primary" disabled>선택 블록 빼기</button><small>화면 클릭이 어려울 때 이용하세요.</small></div>
  <p id="onlineMessage" class="onlineMessage" role="status" aria-live="polite"></p>
 </section>
 
@@ -562,8 +564,8 @@ Deno.serve(async (req: Request) =&gt; {
   </section>
   <section class="installCard">
    <h3>5. 사용자 운영 안내</h3>
-   <div class="operationGrid"><div><b>방장</b><ol><li>온라인 멀티 → 이름 입력 → 새 방 만들기.</li><li>초대 링크 복사 → 카카오톡 단체방 공유.</li><li>내기 내용과 랜덤 순번 설정 → 게임 시작.</li><li>방장 기기에서 탑을 계산하므로 탭을 계속 열어 둡니다.</li></ol></div><div><b>참가자</b><ol><li>초대 링크 열기 → 이름 입력 → 방 참가.</li><li>자신의 순번에만 블록 선택.</li><li>안전 통과 시 다음 순번, 탑 붕괴 시 그 차례의 1인만 내기 당첨.</li><li>재접속은 기존 브라우저·같은 방 코드 사용.</li></ol></div></div>
-   <h4>배포 후 점검 체크리스트</h4>
+   <div class="operationGrid"><div><b>방장</b><ol><li>온라인 멀티 → 이름 입력 → 새 방 만들기.</li><li>초대 링크 복사 → 카카오톡 단체방 공유.</li><li>내기 내용과 랜덤 순번 설정 → 게임 시작.</li><li>방장 기기에서 탑을 계산하므로 탭을 계속 열어 둡니다. 숨겨진 탭에서도 보조 타이머로 계산하지만, 브라우저나 스마트폰이 절전 상태를 만들면 지연될 수 있습니다. 게임 중 방장 화면을 켜 두는 것을 권장합니다.</li></ol></div><div><b>참가자</b><ol><li>초대 링크 열기 → 이름 입력 → 방 참가.</li><li>내 차례에 탑을 클릭·터치하면 블록을 뺍니다. 직접 선택이 어려우면 온라인 방의 블록 번호 선택 → 선택 블록 빼기를 이용하세요. 맨 위층은 제외됩니다.</li><li>안전 통과 시 다음 순번, 탑 붕괴 시 그 차례의 1인만 내기 당첨.</li><li>재접속은 기존 브라우저·같은 방 코드 사용.</li></ol></div></div>
+   <p class="caution">2인 점검은 서로 다른 기기 또는 별도의 브라우저 프로필·시크릿 창을 이용하세요. 일반 탭끼리는 같은 익명 로그인 세션을 공유할 수 있습니다. 기존 설치를 사용 중이면 이번 수정판은 index.html만 교체하면 됩니다(SQL 및 Edge Function 변경 없음).</p><h4>배포 후 점검 체크리스트</h4>
    <label class="installCheck"><input type="checkbox">서로 다른 스마트폰 또는 다른 브라우저 프로필 2개에서 참가</label>
    <label class="installCheck"><input type="checkbox">방 생성·입장·랜덤 순번, 내 차례 이외 조작 차단</label>
    <label class="installCheck"><input type="checkbox">블록 위치 공유, 안전 통과·붕괴·내기 1인 판정</label>
@@ -831,7 +833,29 @@ for(let layer=0;layer<LAYERS;layer++)for(let col=0;col<3;col++){const odd=layer%
 readyAt=simTime+1.25;status('탑의 균형을 맞추는 중…');dashboard();setPanMode(false);resetCamera();}
 function topLayer(){return Math.max(-1,...blocks.filter(b=>!b.removed).map(b=>b.layer));}
 function physicalEligible(b){return !!b&&!b.removed&&b.layer<topLayer()&&phase==='ready'&&!settingsPaused&&unstableSince===null&&towerQuiet();}
-function eligible(b){return physicalEligible(b)&&(!online()||canPick());}
+// 온라인 선택은 방장의 물리 엔진이 아니라 서버의 확정 스냅샷을 기준으로 검사합니다.
+function onlineBlockError(b){
+ const r=net.room;
+ if(!r)return '온라인 방에 연결되어 있지 않습니다.';
+ if(r.stage==='lobby')return r.members.length<2?'2명 이상 참가한 뒤 방장이 게임 시작을 눌러 주세요.':'방장이 게임 시작을 누르면 블록을 뺄 수 있습니다.';
+ if(r.stage==='starting')return '방장이 탑을 준비 중입니다. 잠시 기다려 주세요.';
+ if(r.stage==='moving')return '현재 블록을 빼는 중입니다. 완료 후 다음 차례를 기다려 주세요.';
+ if(r.stage!=='ready')return '게임이 종료되었습니다. 새 라운드를 시작하세요.';
+ if(!net.connected)return '서버 연결 확인 중입니다. 상단의 동기화를 눌러 주세요.';
+ if(net.command)return '선택을 서버에 전송 중입니다. 잠시 기다려 주세요.';
+ if(!myTurn())return (r.members[Number(r.turn_index)]?.name||'다른 참가자')+' 차례입니다. 내 차례를 기다려 주세요.';
+ if(!poseValid(r.snapshot))return '블록 상태를 동기화 중입니다. 상단의 동기화를 눌러 주세요.';
+ if(!b)return '탑의 블록을 직접 클릭하거나 아래 블록 선택 메뉴를 이용하세요.';
+ const i=blocks.indexOf(b),v=r.snapshot[i];
+ if(i<0||!v||v[7]!==0||v[8]!==1||b.removed||!b.mesh.visible)return '이미 빠졌거나 표시되지 않는 블록입니다.';
+ const top=Math.max(-1,...r.snapshot.map((p,j)=>p[7]===0?Math.floor(j/3):-1));
+ if(Math.floor(i/3)>=top)return '맨 위층은 선택할 수 없습니다. 다른 층을 선택하세요.';
+ return '';
+}
+function eligible(b){return online()?!onlineBlockError(b):physicalEligible(b);}
+function reportPick(text,bad=false){status(text);if(online())msg(text,bad);}
+function gestureRound(){return online()?`${net.room.code}:${net.room.round_no}:${net.room.turn_no}:${net.room.stage}`:'local';}
+
 // 6. 클릭/터치와 카메라 드래그를 구분합니다.
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();
 function rayBlock(e){const r=canvas.getBoundingClientRect();if(!r.width||!r.height)return null;ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);camera.updateMatrixWorld();scene.updateMatrixWorld(true);ray.setFromCamera(ndc,camera);const hits=ray.intersectObjects(blocks.filter(b=>!b.removed&&b.mesh.visible).map(b=>b.mesh),false);return hits[0]?.object.userData.block||null;}
@@ -881,8 +905,9 @@ function setPanMode(enabled){
   $('panMode').setAttribute('aria-pressed',String(enabled));
   $('panMode').textContent=enabled?'시점 이동 중':'시점 이동';
   clearHover();
+  if(online()&&enabled)status('시점 이동 중 · 다시 끄면 블록을 직접 선택할 수 있습니다.');
 }
-$('panMode').onclick=()=>setPanMode(!panMode);
+$('panMode').onclick=()=>{setPanMode(!panMode);if(!panMode&&online())status(canPick()?'내 차례 · 블록을 선택하세요.':onlineBlockError(null));};
 // 포인터가 캔버스 밖에서 끝나거나 화면이 전환되면 입력 상태를 정리합니다.
 function resetPointer(){pointerStart=null;pointers.clear();cancelPan();clearHover();}
 canvas.addEventListener('pointerdown',e=>{
@@ -896,10 +921,11 @@ canvas.addEventListener('pointerdown',e=>{
     try{canvas.setPointerCapture(e.pointerId);}catch{}
     return;
   }
-  if(e.pointerType==='mouse'&&e.isPrimary)pointers.clear();
+  // 새 기본 포인터가 들어오면 이전 취소/캡처 해제 누락 상태를 복구합니다.
+  if(e.isPrimary!==false)pointers.clear();
   pointers.add(e.pointerId);
   if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||pointers.size>1){pointerStart=null;clearHover();return;}
-  if(pointers.size===1&&e.isPrimary&&e.button===0)pointerStart={id:e.pointerId,x:e.clientX,y:e.clientY,block:rayBlock(e)};
+  if(pointers.size===1&&e.isPrimary!==false&&e.button===0)pointerStart={id:e.pointerId,x:e.clientX,y:e.clientY,block:rayBlock(e),limit:e.pointerType==='touch'?14:8,round:gestureRound()};
   else pointerStart=null;
 },true);
 window.addEventListener('pointermove',e=>{
@@ -909,7 +935,7 @@ window.addEventListener('pointermove',e=>{
     if(before&&after){moveCamera(after.x-before.x,after.y-before.y);if(before.span>2&&after.span>2)pinchCamera(before.span/after.span);}
     return;
   }
-  if(pointerStart&&e.pointerId===pointerStart.id&&Math.hypot(e.clientX-pointerStart.x,e.clientY-pointerStart.y)>8)pointerStart=null;
+  if(pointerStart&&e.pointerId===pointerStart.id&&Math.hypot(e.clientX-pointerStart.x,e.clientY-pointerStart.y)>pointerStart.limit)pointerStart=null;
 },{capture:true,passive:false});
 canvas.addEventListener('pointermove',e=>{if(!panMode&&e.pointerType==='mouse'&&!pointers.size){const b=rayBlock(e);if(eligible(b)){hover=b;outline.visible=true;canvas.style.cursor='pointer';}else clearHover();}},true);
 function endPan(e){
@@ -924,15 +950,20 @@ window.addEventListener('pointerup',e=>{
   const p=pointerStart;pointers.delete(e.pointerId);
   if(panMode||!p||p.id!==e.pointerId)return;
   pointerStart=null;
-  if(Math.hypot(e.clientX-p.x,e.clientY-p.y)>8)return;
+  if(Math.hypot(e.clientX-p.x,e.clientY-p.y)>p.limit)return;
   const r=canvas.getBoundingClientRect();
-  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;
-  const b=p.block;
-  if(eligible(b)){if(online())requestOnlineMove(b);else startPull(b);}
-  else if(b&&phase==='ready'&&b.layer===topLayer())status('맨 위층은 선택할 수 없습니다. 다른 층을 선택하세요.');else if(b&&online()&&!canPick())status('현재는 내 차례가 아닙니다.');
+  if(e.clientX<r.left||e.clientX>r.left+r.width||e.clientY<r.top||e.clientY>r.top+r.height)return;
+  const b=p.block||rayBlock(e);
+  if(online()){
+   if(p.round!==gestureRound()){reportPick('차례 또는 게임 상태가 바뀌었습니다. 다시 선택하세요.');return;}
+   requestOnlineMove(b);
+  }else if(eligible(b))startPull(b);
+  else if(b&&phase==='ready'&&b.layer===topLayer())status('맨 위층은 선택할 수 없습니다. 다른 층을 선택하세요.');
 },true);
 window.addEventListener('pointercancel',e=>{if(endPan(e))return;pointers.delete(e.pointerId);if(pointerStart?.id===e.pointerId)pointerStart=null;clearHover();},true);
-canvas.addEventListener('lostpointercapture',e=>{panPointers.delete(e.pointerId);pointers.delete(e.pointerId);if(pointerStart?.id===e.pointerId)pointerStart=null;});
+// OrbitControls가 캡처를 해제해도 창의 pointerup까지 클릭 후보를 유지합니다.
+// 실제 취소, 드래그, 멀티터치, 흐림 이벤트에서는 별도로 후보를 제거합니다.
+canvas.addEventListener('lostpointercapture',e=>{panPointers.delete(e.pointerId);pointers.delete(e.pointerId);});
 canvas.addEventListener('pointerleave',()=>{clearHover();});
 window.addEventListener('blur',resetPointer);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)resetPointer();});
@@ -1075,7 +1106,8 @@ const net={client:null,uid:null,driver:crypto.randomUUID?crypto.randomUUID():([1
 const online=()=>!!net.room;
 const owning=()=>online()&&net.room.host_id===net.uid&&net.room.driver===net.driver;
 const isHost=()=>online()&&net.room.host_id===net.uid;
-const canPick=()=>online()&&net.connected&&!net.command&&net.room.stage==='ready'&&net.room.members[net.room.turn_index]?.id===net.uid;
+const myTurn=()=>online()&&net.room.members[Number(net.room.turn_index)]?.id===net.uid;
+const canPick=()=>online()&&net.connected&&!net.command&&net.room.stage==='ready'&&myTurn()&&poseValid(net.room.snapshot);
 const sameRunner=()=>net.runner&&online()&&owning()&&net.runner.round===net.room.round_no&&net.runner.stage===net.room.stage&&(net.room.stage!=='moving'||net.runner.move===net.room.move_id);
 const safeLoad=(k,f='')=>{try{return localStorage.getItem(k)||f}catch{return f}};
 const safeSave=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
@@ -1128,8 +1160,29 @@ function fmtErr(e){
  if(/fetch|network|timeout/i.test(s))return '인터넷 또는 Supabase 연결을 확인하세요. 재시도 중입니다.';
  return s;
 }
+// 대체 입력은 실제 블록 클릭과 동일한 RPC/권한/최상층 검사 경로를 사용합니다.
+let pickerKey='';
+function refreshBlockPicker(){
+ const wrap=$('blockPicker'),sel=$('blockChoice'),btn=$('pullChoice');
+ const r=net.room,show=!!r&&r.stage==='ready'&&myTurn();wrap.hidden=!show;
+ if(!show){pickerKey='';sel.disabled=btn.disabled=true;return;}
+ const pose=r.snapshot,valid=poseValid(pose);
+ const top=valid?Math.max(-1,...pose.map((v,i)=>v[7]===0?Math.floor(i/3):-1)):-1;
+ const indices=valid?pose.flatMap((v,i)=>v[7]===0&&v[8]===1&&Math.floor(i/3)<top?[i]:[]):[];
+ const key=[r.code,r.round_no,r.turn_no,indices.join(',')].join(':');
+ if(key!==pickerKey){pickerKey=key;sel.replaceChildren();const hint=document.createElement('option');hint.value='';hint.textContent='층 · 블록 번호 선택';sel.append(hint);
+  for(const i of indices){const o=document.createElement('option');o.value=String(i);o.textContent=`${Math.floor(i/3)+1}층 · ${i%3+1}번 (블록 ${String(i+1).padStart(2,'0')})`;sel.append(o);}
+  sel.value='';
+ }
+ sel.disabled=!canPick()||!indices.length;btn.disabled=sel.disabled||sel.value==='';
+}
+function pullChosen(){
+ const value=$('blockChoice').value;if(value===''){reportPick('먼저 블록 번호를 선택하세요.');return;}
+ const i=Number(value);if(!Number.isInteger(i)||i<0||i>=blocks.length){reportPick('블록 번호가 올바르지 않습니다.',true);return;}
+ return requestOnlineMove(blocks[i]);
+}
 function refreshOnlinePanel(){
- if(!online()){$('onlinePanel').hidden=true;return;}
+ if(!online()){$('onlinePanel').hidden=true;refreshBlockPicker();return;}
  const r=net.room,host=isHost(),owner=owning();
  $('onlinePanel').hidden=false;$('roomCode').textContent=r.code;$('onlineRole').textContent=host?(owner?'방장':'방장 · 다른 탭 제어 중'):'참가자';$('onlineRound').textContent=r.round_no?'라운드 '+r.round_no:'대기실';
  $('netState').textContent=net.connected?(net.realtime?'실시간 연결':'조회 연결'):'연결 확인 중';
@@ -1143,7 +1196,8 @@ function refreshOnlinePanel(){
  if(!$('kickWrap').hidden){const sel=$('kickSelect'),prev=sel.value;sel.replaceChildren();for(const m of r.members){if(m.id===r.host_id)continue;const o=document.createElement('option');o.value=m.id;o.textContent=m.name;sel.append(o);}if([...sel.options].some(o=>o.value===prev))sel.value=prev;$('kickPlayer').disabled=net.command||!sel.options.length;}
  $('leaveRoom').textContent=owner?'방 종료':'나가기';$('leaveRoom').disabled=net.command;
  const current=r.members[r.turn_index]?.name||'';
- $('onlineStage').textContent=r.stage==='lobby'?'대기실 · '+r.members.length+'명 참가':r.stage==='starting'?'탑 초기화 중':r.stage==='moving'?current+' · 블록 추출 중':r.stage==='ready'?(canPick()?'내 차례 · 블록을 선택하세요':current+' 차례 · 관전 중'):r.stage==='over'?'탑 붕괴 · 게임 종료':r.stage==='complete'?'모두 안전 통과':'방 종료';
+ $('onlineStage').textContent=r.stage==='lobby'?'대기실 · '+r.members.length+'명 참가 · '+(r.members.length<2?'2명 이상 참가 필요':'방장이 게임 시작을 눌러 주세요'):r.stage==='starting'?'탑 초기화 중':r.stage==='moving'?current+' · 블록 추출 중':r.stage==='ready'?(canPick()?'내 차례 · 블록 클릭 또는 번호 선택':myTurn()?(net.command?'내 차례 · 선택 전송 중':'내 차례 · 서버 동기화 확인 중'):current+' 차례 · 관전 중'):r.stage==='over'?'탑 붕괴 · 게임 종료':r.stage==='complete'?'모두 안전 통과':'방 종료';
+ refreshBlockPicker();
  if(r.stage==='moving'&&Date.now()-Date.parse(r.updated_at)>12000&&(!owner||!net.runner))$('onlineStage').textContent='방장 연결 대기 · 같은 방 재접속 시 복구';
 }
 function copyText(value,target){
@@ -1222,12 +1276,12 @@ function applyRoom(r,{force=false}={}){
     if(poseValid(r.snapshot))setPose(r.snapshot,true,true);
     phase=r.stage;unstableSince=null;quietSince=null;
     if(r.stage==='ready'){
-      $('resultOverlay').hidden=true;stopFX();status(r.last_event+' · '+(canPick()?'내 차례':r.members[r.turn_index]?.name+' 차례'));
+      $('resultOverlay').hidden=true;stopFX();status(r.last_event+' · '+(myTurn()?'내 차례 · 블록을 선택하세요':r.members[r.turn_index]?.name+' 차례'));
     }else {
       status(r.last_event);const key=r.code+':'+r.round_no+':'+r.stage;
       if(net.shown!==key){net.shown=key;if(r.stage==='over'&&winner){crash();showResult('collapse',winner.award,winner.name);}else showResult('complete','내기 당첨자 없음','모든 참가자');$('next').textContent='결과 확인 · 닫기';}
     }
-   }else{phase='spectating';status(r.stage==='lobby'?'온라인 대기실 · 방장이 시작할 때까지 기다리세요.':'탑 준비 중…');}
+   }else{phase='spectating';status(r.stage==='lobby'?onlineBlockError(null):'탑 준비 중…');}
   }
  }
  dashboard();refreshOnlinePanel();
@@ -1285,12 +1339,14 @@ async function roomAction(name,args={},confirmation=''){
   const r=await rpc(name,{p_code:old,...args});
   if(epoch!==net.epoch)return;
   if(name==='leave'){detachOnline('방에서 나왔습니다.');return;}
-  applyRoom(r);msg(name==='start'?'방장 기기에서 게임을 준비합니다.':'방 정보 업데이트 완료');
- }catch(e){if(epoch===net.epoch){msg(fmtErr(e),true);await refreshRoom();}}
+  applyRoom(r);msg(name==='start'?'방장 기기에서 게임을 준비합니다.':name==='move'?'선택 승인 · '+r.last_event:'방 정보 업데이트 완료');
+ }catch(e){if(epoch===net.epoch){const reason=fmtErr(e);msg(reason,true);await refreshRoom();if(name==='move'&&epoch===net.epoch)reportPick('선택 승인 실패 · '+reason,true);}}
  finally{if(epoch===net.epoch)setNetBusy(false);}
 }
 async function requestOnlineMove(b){
- if(!canPick()||!physicalEligible(b))return;
+ const error=onlineBlockError(b);
+ if(error){reportPick(error,true);return;}
+ clearHover();reportPick(`${b.layer+1}층 블록 선택 · 서버 승인 요청 중…`);
  const axis=b.body.quaternion.vmult(new CANNON.Vec3(1,0,0));
  const camVec=new CANNON.Vec3(camera.position.x-b.body.position.x,0,camera.position.z-b.body.position.z);
  const dir=axis.dot(camVec)<0?-1:1;
@@ -1350,6 +1406,8 @@ function initOnline(){
   await roomAction('leave',{p_driver:net.driver});
  };
  $('manualRefresh').onclick=()=>refreshRoom(true);
+ $('blockChoice').onchange=()=>refreshBlockPicker();
+ $('pullChoice').onclick=pullChosen;
  if(query.has('room')){$('onlineOverlay').hidden=false;connectMsg('초대 방 코드를 불러왔습니다. 이름을 입력하고 참가하세요.');}
 }
 
@@ -1379,10 +1437,22 @@ function syncBlockMeshes(dt){
  }
 }
 
-let last=performance.now(),acc=0;function loop(now){
+// 방장 탭이 백그라운드에 있을 때 requestAnimationFrame이 멈추는 브라우저를 위한 보조 처리.
+// 같은 탭에서 보이는 프레임과 숨겨진 타이머가 중복으로 물리를 계산하지 않습니다.
+let backgroundLast=performance.now();
+function backgroundTick(now=performance.now()){
+ const elapsed=Math.min(1,Math.max(0,(now-backgroundLast)/1000));backgroundLast=now;
+ if(!document.hidden||!online()||!owning())return;
+ if(shouldStep()&&!settingsPaused){const steps=Math.max(1,Math.floor(elapsed/STEP));for(let i=0;i<steps;i++){if(!shouldStep())break;physicsStep();}}
+ pumpOnline(now);
+}
+let last=performance.now(),acc=0;
+document.addEventListener('visibilitychange',()=>{backgroundLast=last=performance.now();acc=0;});
+setInterval(backgroundTick,200);
+function loop(now){
  requestAnimationFrame(loop);const dt=Math.min(.12,Math.max(0,(now-last)/1000));last=now;
- if(!settingsPaused&&shouldStep()){acc+=dt;let steps=0;while(acc>=STEP&&steps<15){physicsStep();acc-=STEP;steps++;}if(steps>=15)acc=0;}else acc=0;
- pumpOnline(now);syncBlockMeshes(dt);
+ if(!(online()&&document.hidden)&&!settingsPaused&&shouldStep()){acc+=dt;let steps=0;while(acc>=STEP&&steps<15){physicsStep();acc-=STEP;steps++;}if(steps>=15)acc=0;}else acc=0;
+ if(!(online()&&document.hidden))pumpOnline(now);syncBlockMeshes(dt);
  if(hover&&eligible(hover)){outline.position.copy(hover.mesh.position);outline.quaternion.copy(hover.mesh.quaternion);}else if(hover)clearHover();
  $('settings').disabled=online()||!['ready','boot','over','complete'].includes(phase);$('reset').disabled=online();
  if(phase==='result'&&!online())$('next').disabled=unstableSince!==null||!towerQuiet();
