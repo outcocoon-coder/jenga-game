@@ -1,6 +1,5 @@
 <!doctype html>
-<html lang="ko">
-<head>
+<html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>3D 젠가 ONLINE — 최종 내기 당첨 · 온라인 연결 설정 (R3)</title>
 <style>
@@ -133,23 +132,23 @@ THE SOFTWARE.
 </head>
 <body><main class="shell">
 <header><div><div class="eyebrow">3D JENGA · LOCAL / ONLINE</div><h1>3D 젠가 <span style="color:var(--gold)">·</span> 내기 당첨</h1><div class="sub">탑을 무너뜨린 마지막 참가자 1인만 당첨!</div></div><div class="actions"><button id="onlineButton" class="primary">온라인 멀티</button><button id="guideButton">배포 가이드</button><button id="fullscreen" type="button" aria-pressed="false">전체화면 켜기</button><button id="panMode" type="button" aria-pressed="false" title="켜면 한 손가락 또는 마우스 왼쪽 드래그로 시점을 이동합니다.">시점 이동</button><button id="sound" aria-pressed="true">소리 켜짐</button><button id="settings">게임 설정</button><button id="reset" class="primary">새로 쌓기</button></div></header>
-<section id="onlinePanel" class="onlinePanel" hidden aria-label="온라인 게임 방">
+<section id="onlinePanel" class="onlinePanel" hidden="" aria-label="온라인 게임 방">
  <div class="onlineTop"><div class="roomInfo"><span class="onlineLabel">온라인 방 · R3</span><strong id="roomCode">--------</strong><span id="onlineRole" class="onlineChip"></span><span id="onlineRound" class="onlineChip"></span><span id="netState" class="netState"></span></div>
  <div class="onlineActions"><button id="copyRoom">코드 복사</button><button id="copyInvite">초대 링크</button><button id="manualRefresh" title="서버 상태 다시 조회">동기화</button><button id="leaveRoom">나가기</button></div></div>
- <div class="onlineMiddle"><strong id="onlineStage" role="status"></strong><div class="onlineActions"><button id="startOnline" class="primary" hidden>게임 시작</button><button id="backLobby" hidden>대기실로</button><button id="reclaimHost" hidden>방장 제어권 가져오기</button></div></div>
- <div id="onlineOptions" class="onlineOptions" hidden><label for="onlinePenalty">최종 내기 (줄마다 1개)</label><textarea id="onlinePenalty" rows="2"></textarea><label class="onlineCheck"><input id="onlineRandom" type="checkbox" checked> 시작할 때 참가자 순번 랜덤 설정</label></div>
- <div id="kickWrap" class="onlineActions" hidden><select id="kickSelect" aria-label="제외할 참가자"></select><button id="kickPlayer">참가자 제외</button></div>
- <div id="blockPicker" class="onlineActions blockPicker" hidden><label for="blockChoice">블록 선택 보조</label><select id="blockChoice" aria-label="선택할 블록"></select><button id="pullChoice" class="primary" disabled>선택 블록 빼기</button><small>화면 클릭이 어려울 때 이용하세요.</small></div>
+ <div class="onlineMiddle"><strong id="onlineStage" role="status"></strong><div class="onlineActions"><button id="startOnline" class="primary" hidden="">게임 시작</button><button id="backLobby" hidden="">대기실로</button><button id="reclaimHost" hidden="">방장 제어권 가져오기</button></div></div>
+ <div id="onlineOptions" class="onlineOptions" hidden=""><label for="onlinePenalty">최종 내기 (줄마다 1개)</label><textarea id="onlinePenalty" rows="2"></textarea><label class="onlineCheck"><input id="onlineRandom" type="checkbox" checked=""> 시작할 때 참가자 순번 랜덤 설정</label></div>
+ <div id="kickWrap" class="onlineActions" hidden=""><select id="kickSelect" aria-label="제외할 참가자"></select><button id="kickPlayer">참가자 제외</button></div>
+ <div id="blockPicker" class="onlineActions blockPicker" hidden=""><label for="blockChoice">블록 선택 보조</label><select id="blockChoice" aria-label="선택할 블록"></select><button id="pullChoice" class="primary" disabled="">선택 블록 빼기</button><small>화면 클릭이 어려울 때 이용하세요.</small></div>
  <p id="onlineMessage" class="onlineMessage" role="status" aria-live="polite"></p>
  <details class="onlineDiagnostic"><summary>온라인 오류 진단</summary><pre id="onlineDiagnostics" aria-live="off"></pre><button id="copyDiagnostics" type="button">진단 내용 복사</button></details>
 </section>
 
 <section class="stats" aria-label="게임 현황"><div class="stat"><small>남은 블록</small><strong id="remaining">54 <span>/ 54</span></strong></div><div class="stat"><small>안전 통과</small><strong class="white" id="safeCount">0</strong></div><div class="stat"><small>최종 내기 당첨</small><strong class="red" id="penaltyCount">미정</strong></div></section>
-<div class="layout"><section class="stage" aria-label="3D 젠가 게임"><div id="view"></div><div id="loading" class="loading"><b>3D 젠가 준비 중</b><p>Three.js와 물리 엔진을 불러오는 중입니다.</p><button id="retry" hidden onclick="location.reload()">다시 불러오기</button></div><div class="stageTop"><div class="pill"><b id="turn">플레이어 1 · 1턴</b><small id="status" role="status" aria-live="polite">블록을 준비하고 있습니다.</small></div><button id="camera">시점 초기화</button></div></section>
+<div class="layout"><section class="stage" aria-label="3D 젠가 게임"><div id="view"></div><div id="loading" class="loading"><b>3D 젠가 준비 중</b><p>Three.js와 물리 엔진을 불러오는 중입니다.</p><button id="retry" hidden="" onclick="location.reload()">다시 불러오기</button></div><div class="stageTop"><div class="pill"><b id="turn">플레이어 1 · 1턴</b><small id="status" role="status" aria-live="polite">블록을 준비하고 있습니다.</small></div><button id="camera">시점 초기화</button></div></section>
 <aside class="side"><section class="panel"><div class="panelHead"><h2>참가자 순번</h2><button id="shuffle" type="button">순번 랜덤</button></div><div class="players" id="players"></div><p id="orderNote">첫 블록 선택 전 순번을 섞을 수 있습니다.</p></section><section class="panel"><h2>게임 규칙</h2><div class="rule"><b class="white">안전 통과</b><p>블록 분리 후 탑이 안정되면 다음 참가자로 넘어갑니다.</p></div><div class="rule"><b class="red">내기 당첨 · 1명</b><p>탑이 무너진 원인이 된 마지막 블록을 선택한 참가자에게만 설정된 내기 중 1개가 적용됩니다.</p></div><p>맨 위층은 선택할 수 없습니다. 블록은 다시 쌓지 않습니다.</p><p><b>조작법</b><br>블록 클릭·터치: 빼내기<br>한 손가락·왼쪽 드래그: 회전<br>휠·두 손가락 벌리기: 확대·축소<br>오른쪽 드래그·두 손가락 함께 드래그: 상하·좌우 이동<br><b>시점 이동</b> 버튼을 켜면 한 손가락·왼쪽 드래그로 이동합니다. 다시 끄면 블록 선택과 회전이 가능합니다.</p></section><section class="panel"><h2>진행 기록 <span class="tag" id="historyCount">0회</span></h2><ul id="history"><li style="color:var(--muted)">아직 뽑힌 블록이 없습니다.</li></ul></section></aside></div><p class="foot">물리 기반 게임 · 실제 강체의 균형에 따라 결과가 달라집니다. 내기 내용은 참가자 간 사전에 합의해 주세요.</p></main>
-<div class="overlay" id="settingsOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="modalHead"><h2 id="settingsTitle">게임 설정</h2><button id="closeSettings" aria-label="설정 닫기">닫기</button></div><p>참가자, 랜덤 순번, 내기 내용은 첫 블록 선택 전 또는 새 게임부터 적용됩니다. 붕괴 시 내기 내용 중 1개만 선정합니다.</p><h3>참가자 이름 (줄마다 한 명, 1~20명)</h3><textarea id="playerEdit" maxlength="800"></textarea><label class="orderChoice"><input id="randomOrder" type="checkbox"> 새로 쌓을 때 순번 자동 랜덤 설정</label><h3 class="red">내기 내용 (최종 당첨자 1인)</h3><div id="penaltyEdit"></div><button id="addPenalty">+ 내기 추가</button><p id="settingsError" class="error" role="alert"></p><div class="formActions"><button id="defaults">기본값 복원</button><button id="saveSettings" class="primary">설정 저장</button></div></section></div>
-<div class="overlay" id="resultOverlay" hidden><section id="resultCard" class="modal result" role="dialog" aria-modal="true" aria-labelledby="resultTitle"><div id="resultPlayer" class="sub"></div><div class="model3d" aria-hidden="true"><div class="cube"><i class="front"></i><i class="back"></i><i class="top"></i><i class="bottom"></i><i class="left"></i><i class="right"></i></div></div><div id="resultType" class="type"></div><h2 id="resultTitle"></h2><div id="resultText" class="award"></div><p id="resultNote"></p><button id="next" class="primary">다음 사람 차례</button></section></div><canvas id="fx" aria-hidden="true"></canvas>
-<div class="overlay" id="onlineOverlay" hidden>
+<div class="overlay" id="settingsOverlay" hidden=""><section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="modalHead"><h2 id="settingsTitle">게임 설정</h2><button id="closeSettings" aria-label="설정 닫기">닫기</button></div><p>참가자, 랜덤 순번, 내기 내용은 첫 블록 선택 전 또는 새 게임부터 적용됩니다. 붕괴 시 내기 내용 중 1개만 선정합니다.</p><h3>참가자 이름 (줄마다 한 명, 1~20명)</h3><textarea id="playerEdit" maxlength="800"></textarea><label class="orderChoice"><input id="randomOrder" type="checkbox"> 새로 쌓을 때 순번 자동 랜덤 설정</label><h3 class="red">내기 내용 (최종 당첨자 1인)</h3><div id="penaltyEdit"></div><button id="addPenalty">+ 내기 추가</button><p id="settingsError" class="error" role="alert"></p><div class="formActions"><button id="defaults">기본값 복원</button><button id="saveSettings" class="primary">설정 저장</button></div></section></div>
+<div class="overlay" id="resultOverlay" hidden=""><section id="resultCard" class="modal result" role="dialog" aria-modal="true" aria-labelledby="resultTitle"><div id="resultPlayer" class="sub"></div><div class="model3d" aria-hidden="true"><div class="cube"><i class="front"></i><i class="back"></i><i class="top"></i><i class="bottom"></i><i class="left"></i><i class="right"></i></div></div><div id="resultType" class="type"></div><h2 id="resultTitle"></h2><div id="resultText" class="award"></div><p id="resultNote"></p><button id="next" class="primary">다음 사람 차례</button></section></div><canvas id="fx" aria-hidden="true"></canvas>
+<div class="overlay" id="onlineOverlay" hidden="">
  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
  <div class="modalHead"><h2 id="connectTitle">온라인 멀티플레이</h2><button id="closeOnline" aria-label="온라인 연결 닫기">닫기</button></div>
  <p>친구들과 같은 게임방에 입장하세요. 2~20명이 돌아가며 블록을 선택합니다.</p>
@@ -166,7 +165,7 @@ THE SOFTWARE.
  <button id="guideFromConnect" class="wideButton">Supabase · GitHub · Vercel 배포 가이드 보기</button>
  </section>
 </div>
-<div class="overlay" id="guideOverlay" hidden>
+<div class="overlay" id="guideOverlay" hidden="">
  <section class="modal guideModal installModal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
   <div class="modalHead"><div><div class="eyebrow">ONLINE SETUP</div><h2 id="guideTitle">온라인 연결 설정</h2></div><button id="closeGuide" aria-label="가이드 닫기">닫기</button></div>
   <p>거미 줄타기 온라인과 같은 5단계 설치 순서입니다. 젠가 게임의 물리 계산은 방장 기기에서, 인증·명령·상태 동기화는 Supabase에서 처리합니다.</p>
@@ -176,26 +175,26 @@ THE SOFTWARE.
    <p>Supabase에서 새 프로젝트를 만든 다음 SQL Editor → New query에 아래 전체 SQL을 붙여넣고 Run을 누릅니다.</p>
    <ol><li>Authentication → Sign In / Providers(또는 Auth 설정) → <b>Anonymous sign-ins</b> 활성화.</li><li>SQL 실행: <code>jenga_rooms_v1</code> 테이블, RLS 정책, 방·순번·물리 상태·당첨 RPC, Realtime publication을 생성합니다.</li><li>Database → Publications(또는 Replication)에서 <code>supabase_realtime</code>에 <code>jenga_rooms_v1</code>이 포함됐는지 확인합니다.</li></ol>
    <div class="onlineActions"><button id="copySQL" class="primary">SQL 복사</button><button id="downloadSQL">SQL 파일 저장</button><button id="showSQL" aria-expanded="false">코드 보기</button><a class="installLink" href="https://supabase.com/dashboard" target="_blank" rel="noopener noreferrer">Supabase 열기 ↗</a></div>
-   <textarea id="setupSQL" readonly rows="12" hidden spellcheck="false" aria-label="Supabase 초기화 SQL">-- Jenga online v1 | 새 Supabase 프로젝트 권장. 동일 SQL 재실행 가능.
+   <textarea id="setupSQL" readonly="" rows="12" hidden="" spellcheck="false" aria-label="Supabase 초기화 SQL">-- Jenga online v1 | 새 Supabase 프로젝트 권장. 동일 SQL 재실행 가능.
 begin;
 create table if not exists public.jenga_rooms_v1 (
- code text primary key check (code ~ &#x27;^[A-F0-9]{8}$&#x27;),
+ code text primary key check (code ~ '^[A-F0-9]{8}$'),
  host_id uuid not null,
  driver uuid not null,
- members jsonb not null check (jsonb_typeof(members)=&#x27;array&#x27; and jsonb_array_length(members) between 1 and 20),
- stage text not null default &#x27;lobby&#x27; check(stage in (&#x27;lobby&#x27;,&#x27;starting&#x27;,&#x27;ready&#x27;,&#x27;moving&#x27;,&#x27;over&#x27;,&#x27;complete&#x27;,&#x27;closed&#x27;)),
+ members jsonb not null check (jsonb_typeof(members)='array' and jsonb_array_length(members) between 1 and 20),
+ stage text not null default 'lobby' check(stage in ('lobby','starting','ready','moving','over','complete','closed')),
  round_no integer not null default 0,
  turn_index integer not null default 0,
  turn_no integer not null default 1,
- penalties jsonb not null default &#x27;[]&#x27;,
+ penalties jsonb not null default '[]',
  snapshot jsonb,
  frame jsonb,
  move_id uuid,
  move_block integer,
  direction integer,
- history jsonb not null default &#x27;[]&#x27;,
+ history jsonb not null default '[]',
  winner jsonb,
- last_event text not null default &#x27;대기실&#x27;,
+ last_event text not null default '대기실',
  revision bigint not null default 0,
  updated_at timestamptz not null default now()
 );
@@ -204,40 +203,40 @@ revoke all on public.jenga_rooms_v1 from public, anon, authenticated;
 grant select on public.jenga_rooms_v1 to authenticated;
 drop policy if exists jenga_member_read on public.jenga_rooms_v1;
 create policy jenga_member_read on public.jenga_rooms_v1 for select to authenticated
- using (members @&gt; jsonb_build_array(jsonb_build_object(&#x27;id&#x27;,auth.uid()::text)));
+ using (members @&gt; jsonb_build_array(jsonb_build_object('id',auth.uid()::text)));
 
 -- 모든 변경 RPC에서 행 잠금 및 로그인/방 멤버 확인. 내부 함수는 외부 실행 금지.
 create or replace function public.jenga_v1_member(p_code text)
-returns public.jenga_rooms_v1 language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns public.jenga_rooms_v1 language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1;
 begin
- if auth.uid() is null then raise exception &#x27;로그인이 필요합니다&#x27;; end if;
+ if auth.uid() is null then raise exception '로그인이 필요합니다'; end if;
  select * into r from public.jenga_rooms_v1 where code=upper(trim(p_code)) for update;
- if not found or not (r.members @&gt; jsonb_build_array(jsonb_build_object(&#x27;id&#x27;,auth.uid()::text))) then raise exception &#x27;방을 찾을 수 없거나 참가자가 아닙니다&#x27;; end if;
+ if not found or not (r.members @&gt; jsonb_build_array(jsonb_build_object('id',auth.uid()::text))) then raise exception '방을 찾을 수 없거나 참가자가 아닙니다'; end if;
  return r;
 end $$;
 create or replace function public.jenga_v1_host(p_code text,p_driver uuid)
-returns public.jenga_rooms_v1 language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns public.jenga_rooms_v1 language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1;
 begin
  r:=public.jenga_v1_member(p_code);
- if r.host_id&lt;&gt;auth.uid() or p_driver is distinct from r.driver then raise exception &#x27;이 기기에 방장 제어권이 없습니다. 재접속하세요&#x27;; end if;
+ if r.host_id&lt;&gt;auth.uid() or p_driver is distinct from r.driver then raise exception '이 기기에 방장 제어권이 없습니다. 재접속하세요'; end if;
  return r;
 end $$;
 -- 배열 54개, 각 블록 [x,y,z,qx,qy,qz,qw,removed,visible].
 create or replace function public.jenga_v1_pose_ok(p jsonb)
-returns boolean language plpgsql immutable set search_path=&#x27;&#x27; as $$
+returns boolean language plpgsql immutable set search_path='' as $$
 declare b jsonb; v jsonb; n numeric; i integer;
 begin
- if p is null or jsonb_typeof(p)&lt;&gt;&#x27;array&#x27; then return false; end if;
+ if p is null or jsonb_typeof(p)&lt;&gt;'array' then return false; end if;
  if jsonb_array_length(p)&lt;&gt;54 then return false; end if;
  for b in select value from jsonb_array_elements(p) loop
-  if jsonb_typeof(b)&lt;&gt;&#x27;array&#x27; then return false; end if;
+  if jsonb_typeof(b)&lt;&gt;'array' then return false; end if;
   if jsonb_array_length(b)&lt;&gt;9 then return false; end if;
   for i in 0..8 loop
    v:=b-&gt;i;
-   if jsonb_typeof(v)&lt;&gt;&#x27;number&#x27; then return false; end if;
-   n:=(v#&gt;&gt;&#x27;{}&#x27;)::numeric;
+   if jsonb_typeof(v)&lt;&gt;'number' then return false; end if;
+   n:=(v#&gt;&gt;'{}')::numeric;
    if i&lt;=2 and abs(n)&gt;1000 then return false; end if;
    if i between 3 and 6 and abs(n)&gt;1.01 then return false; end if;
    if i&gt;=7 and n not in (0,1) then return false; end if;
@@ -247,171 +246,171 @@ begin
  return true;
 end $$;
 create or replace function public.jenga_v1_penalties_ok(p jsonb)
-returns boolean language plpgsql immutable set search_path=&#x27;&#x27; as $$
+returns boolean language plpgsql immutable set search_path='' as $$
 declare x jsonb;
 begin
- if p is null or jsonb_typeof(p)&lt;&gt;&#x27;array&#x27; then return false; end if;
+ if p is null or jsonb_typeof(p)&lt;&gt;'array' then return false; end if;
  if jsonb_array_length(p) not between 1 and 50 then return false; end if;
  for x in select value from jsonb_array_elements(p) loop
-  if jsonb_typeof(x)&lt;&gt;&#x27;string&#x27; or char_length(trim(x#&gt;&gt;&#x27;{}&#x27;)) not between 1 and 120 then return false; end if;
+  if jsonb_typeof(x)&lt;&gt;'string' or char_length(trim(x#&gt;&gt;'{}')) not between 1 and 120 then return false; end if;
  end loop;
  return true;
 end $$;
 create or replace function public.jenga_v1_create(p_name text,p_driver uuid)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; c text; tries integer:=0;
 begin
- if auth.uid() is null or p_driver is null then raise exception &#x27;로그인이 필요합니다&#x27;; end if;
- if p_name is null or char_length(trim(p_name)) not between 1 and 32 then raise exception &#x27;이름은 1~32자입니다&#x27;; end if;
+ if auth.uid() is null or p_driver is null then raise exception '로그인이 필요합니다'; end if;
+ if p_name is null or char_length(trim(p_name)) not between 1 and 32 then raise exception '이름은 1~32자입니다'; end if;
  loop
   tries:=tries+1;
-  c:=upper(substr(replace(gen_random_uuid()::text,&#x27;-&#x27;,&#x27;&#x27;),1,8));
+  c:=upper(substr(replace(gen_random_uuid()::text,'-',''),1,8));
   insert into public.jenga_rooms_v1(code,host_id,driver,members)
-   values(c,auth.uid(),p_driver,jsonb_build_array(jsonb_build_object(&#x27;id&#x27;,auth.uid()::text,&#x27;name&#x27;,trim(p_name))))
+   values(c,auth.uid(),p_driver,jsonb_build_array(jsonb_build_object('id',auth.uid()::text,'name',trim(p_name))))
    on conflict (code) do nothing returning * into r;
   if found then return to_jsonb(r); end if;
-  if tries&gt;10 then raise exception &#x27;방 코드 생성 실패&#x27;; end if;
+  if tries&gt;10 then raise exception '방 코드 생성 실패'; end if;
  end loop;
 end $$;
 create or replace function public.jenga_v1_join(p_code text,p_name text,p_driver uuid)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1;
 begin
- if auth.uid() is null or p_driver is null then raise exception &#x27;로그인이 필요합니다&#x27;; end if;
+ if auth.uid() is null or p_driver is null then raise exception '로그인이 필요합니다'; end if;
  select * into r from public.jenga_rooms_v1 where code=upper(trim(p_code)) for update;
- if not found or r.stage=&#x27;closed&#x27; then raise exception &#x27;방이 없거나 종료되었습니다&#x27;; end if;
- if r.members @&gt; jsonb_build_array(jsonb_build_object(&#x27;id&#x27;,auth.uid()::text)) then
+ if not found or r.stage='closed' then raise exception '방이 없거나 종료되었습니다'; end if;
+ if r.members @&gt; jsonb_build_array(jsonb_build_object('id',auth.uid()::text)) then
   if r.host_id=auth.uid() then
    update public.jenga_rooms_v1 set driver=p_driver,revision=revision+1,updated_at=now() where code=r.code returning * into r;
   end if;
   return to_jsonb(r);
  end if;
- if r.stage&lt;&gt;&#x27;lobby&#x27; then raise exception &#x27;게임이 시작되었습니다. 기존 참가자만 재접속할 수 있습니다&#x27;; end if;
- if jsonb_array_length(r.members)&gt;=20 then raise exception &#x27;최대 20명입니다&#x27;; end if;
- if p_name is null or char_length(trim(p_name)) not between 1 and 32 then raise exception &#x27;이름은 1~32자입니다&#x27;; end if;
- update public.jenga_rooms_v1 set members=members||jsonb_build_array(jsonb_build_object(&#x27;id&#x27;,auth.uid()::text,&#x27;name&#x27;,trim(p_name))),revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ if r.stage&lt;&gt;'lobby' then raise exception '게임이 시작되었습니다. 기존 참가자만 재접속할 수 있습니다'; end if;
+ if jsonb_array_length(r.members)&gt;=20 then raise exception '최대 20명입니다'; end if;
+ if p_name is null or char_length(trim(p_name)) not between 1 and 32 then raise exception '이름은 1~32자입니다'; end if;
+ update public.jenga_rooms_v1 set members=members||jsonb_build_array(jsonb_build_object('id',auth.uid()::text,'name',trim(p_name))),revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 create or replace function public.jenga_v1_start(p_code text,p_driver uuid,p_random boolean,p_penalties jsonb)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; roster jsonb;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage not in (&#x27;lobby&#x27;,&#x27;over&#x27;,&#x27;complete&#x27;) then raise exception &#x27;대기실 또는 종료 상태에서 시작하세요&#x27;; end if;
- if jsonb_array_length(r.members)&lt;2 then raise exception &#x27;온라인 게임은 2명 이상 필요합니다&#x27;; end if;
- if not public.jenga_v1_penalties_ok(p_penalties) then raise exception &#x27;내기 1~50개, 각 1~120자 입력&#x27;; end if;
+ if r.stage not in ('lobby','over','complete') then raise exception '대기실 또는 종료 상태에서 시작하세요'; end if;
+ if jsonb_array_length(r.members)&lt;2 then raise exception '온라인 게임은 2명 이상 필요합니다'; end if;
+ if not public.jenga_v1_penalties_ok(p_penalties) then raise exception '내기 1~50개, 각 1~120자 입력'; end if;
  roster:=r.members;
  if p_random then select jsonb_agg(value order by random()) into roster from jsonb_array_elements(r.members); end if;
- update public.jenga_rooms_v1 set members=roster,stage=&#x27;starting&#x27;,round_no=round_no+1,turn_index=0,turn_no=1,
-  penalties=p_penalties,snapshot=null,frame=null,move_id=null,move_block=null,direction=null,history=&#x27;[]&#x27;,winner=null,last_event=&#x27;탑 준비 중&#x27;,revision=revision+1,updated_at=now()
+ update public.jenga_rooms_v1 set members=roster,stage='starting',round_no=round_no+1,turn_index=0,turn_no=1,
+  penalties=p_penalties,snapshot=null,frame=null,move_id=null,move_block=null,direction=null,history='[]',winner=null,last_event='탑 준비 중',revision=revision+1,updated_at=now()
   where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 create or replace function public.jenga_v1_ready(p_code text,p_driver uuid,p_round integer,p_snapshot jsonb)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; b jsonb;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage&lt;&gt;&#x27;starting&#x27; or r.round_no is distinct from p_round then raise exception &#x27;이미 다른 라운드가 시작되었습니다&#x27;; end if;
- if not public.jenga_v1_pose_ok(p_snapshot) then raise exception &#x27;블록 상태 형식 오류&#x27;; end if;
+ if r.stage&lt;&gt;'starting' or r.round_no is distinct from p_round then raise exception '이미 다른 라운드가 시작되었습니다'; end if;
+ if not public.jenga_v1_pose_ok(p_snapshot) then raise exception '블록 상태 형식 오류'; end if;
  for b in select value from jsonb_array_elements(p_snapshot) loop
-  if (b-&gt;&gt;7)::integer&lt;&gt;0 or (b-&gt;&gt;8)::integer&lt;&gt;1 then raise exception &#x27;초기 블록은 모두 있어야 합니다&#x27;; end if;
+  if (b-&gt;&gt;7)::integer&lt;&gt;0 or (b-&gt;&gt;8)::integer&lt;&gt;1 then raise exception '초기 블록은 모두 있어야 합니다'; end if;
  end loop;
- update public.jenga_rooms_v1 set stage=&#x27;ready&#x27;,snapshot=p_snapshot,frame=null,last_event=&#x27;첫 참가자 차례&#x27;,revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ update public.jenga_rooms_v1 set stage='ready',snapshot=p_snapshot,frame=null,last_event='첫 참가자 차례',revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 -- 누구나 요청할 수 있지만 실제 DB에서 차례, 남은 블록, 최상층, 라운드/턴을 원자적으로 검증합니다.
 create or replace function public.jenga_v1_move(p_code text,p_round integer,p_turn integer,p_block integer,p_direction integer)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; top_layer integer;
 begin
  r:=public.jenga_v1_member(p_code);
- if r.stage&lt;&gt;&#x27;ready&#x27; or r.round_no is distinct from p_round or r.turn_no is distinct from p_turn then raise exception &#x27;이미 처리된 차례입니다. 상태를 새로고침하세요&#x27;; end if;
- if (r.members-&gt;r.turn_index-&gt;&gt;&#x27;id&#x27;) is distinct from auth.uid()::text then raise exception &#x27;내 차례가 아닙니다&#x27;; end if;
- if p_block is null or p_block not between 0 and 53 or p_direction is null or p_direction not in (-1,1) then raise exception &#x27;블록 선택 오류&#x27;; end if;
- if (r.snapshot-&gt;p_block-&gt;&gt;7)::integer&lt;&gt;0 then raise exception &#x27;이미 빠진 블록입니다&#x27;; end if;
+ if r.stage&lt;&gt;'ready' or r.round_no is distinct from p_round or r.turn_no is distinct from p_turn then raise exception '이미 처리된 차례입니다. 상태를 새로고침하세요'; end if;
+ if (r.members-&gt;r.turn_index-&gt;&gt;'id') is distinct from auth.uid()::text then raise exception '내 차례가 아닙니다'; end if;
+ if p_block is null or p_block not between 0 and 53 or p_direction is null or p_direction not in (-1,1) then raise exception '블록 선택 오류'; end if;
+ if (r.snapshot-&gt;p_block-&gt;&gt;7)::integer&lt;&gt;0 then raise exception '이미 빠진 블록입니다'; end if;
  select max((ordinality-1)/3) into top_layer from jsonb_array_elements(r.snapshot) with ordinality where (value-&gt;&gt;7)::integer=0;
- if p_block/3&gt;=top_layer then raise exception &#x27;최상층은 선택할 수 없습니다&#x27;; end if;
- update public.jenga_rooms_v1 set stage=&#x27;moving&#x27;,move_id=gen_random_uuid(),move_block=p_block,direction=p_direction,frame=null,last_event=&#x27;블록 추출 중&#x27;,revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ if p_block/3&gt;=top_layer then raise exception '최상층은 선택할 수 없습니다'; end if;
+ update public.jenga_rooms_v1 set stage='moving',move_id=gen_random_uuid(),move_block=p_block,direction=p_direction,frame=null,last_event='블록 추출 중',revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 -- 프레임은 연출용, snapshot은 직전 확정 상태로 유지합니다.
 create or replace function public.jenga_v1_frame(p_code text,p_driver uuid,p_round integer,p_move uuid,p_frame jsonb)
-returns bigint language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns bigint language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage&lt;&gt;&#x27;moving&#x27; or r.round_no is distinct from p_round or r.move_id is distinct from p_move then return r.revision; end if;
- if not public.jenga_v1_pose_ok(p_frame) then raise exception &#x27;프레임 형식 오류&#x27;; end if;
+ if r.stage&lt;&gt;'moving' or r.round_no is distinct from p_round or r.move_id is distinct from p_move then return r.revision; end if;
+ if not public.jenga_v1_pose_ok(p_frame) then raise exception '프레임 형식 오류'; end if;
  update public.jenga_rooms_v1 set frame=p_frame,revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return r.revision;
 end $$;
 create or replace function public.jenga_v1_finish(p_code text,p_driver uuid,p_round integer,p_move uuid,p_outcome text,p_snapshot jsonb)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; actor jsonb; rec jsonb; w jsonb; new_stage text; new_turn integer; new_no integer; award text; i integer; top_layer integer; can_play boolean; new_pose jsonb;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage&lt;&gt;&#x27;moving&#x27; or r.round_no is distinct from p_round or r.move_id is distinct from p_move then raise exception &#x27;이미 처리된 이동입니다&#x27;; end if;
- if p_outcome is null or p_outcome not in (&#x27;safe&#x27;,&#x27;collapse&#x27;,&#x27;retry&#x27;) then raise exception &#x27;결과 형식 오류&#x27;; end if;
- if p_outcome=&#x27;retry&#x27; then
-  update public.jenga_rooms_v1 set stage=&#x27;ready&#x27;,frame=null,move_id=null,move_block=null,direction=null,last_event=&#x27;분리 불확실 · 같은 차례 다시 선택&#x27;,revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ if r.stage&lt;&gt;'moving' or r.round_no is distinct from p_round or r.move_id is distinct from p_move then raise exception '이미 처리된 이동입니다'; end if;
+ if p_outcome is null or p_outcome not in ('safe','collapse','retry') then raise exception '결과 형식 오류'; end if;
+ if p_outcome='retry' then
+  update public.jenga_rooms_v1 set stage='ready',frame=null,move_id=null,move_block=null,direction=null,last_event='분리 불확실 · 같은 차례 다시 선택',revision=revision+1,updated_at=now() where code=r.code returning * into r;
   return to_jsonb(r);
  end if;
- if not public.jenga_v1_pose_ok(p_snapshot) then raise exception &#x27;최종 블록 상태 오류&#x27;; end if;
+ if not public.jenga_v1_pose_ok(p_snapshot) then raise exception '최종 블록 상태 오류'; end if;
  for i in 0..53 loop
-  if i&lt;&gt;r.move_block and (p_snapshot-&gt;i-&gt;&gt;7)::integer&lt;&gt;(r.snapshot-&gt;i-&gt;&gt;7)::integer then raise exception &#x27;선택하지 않은 블록 상태가 변경되었습니다&#x27;; end if;
-  if (p_snapshot-&gt;i-&gt;&gt;7)::integer=0 and (p_snapshot-&gt;i-&gt;&gt;8)::integer&lt;&gt;1 then raise exception &#x27;남은 블록은 표시해야 합니다&#x27;; end if;
-  if p_outcome=&#x27;safe&#x27; and (p_snapshot-&gt;i-&gt;&gt;7)::integer=1 and (p_snapshot-&gt;i-&gt;&gt;8)::integer&lt;&gt;0 then raise exception &#x27;분리 블록은 제거해야 합니다&#x27;; end if;
+  if i&lt;&gt;r.move_block and (p_snapshot-&gt;i-&gt;&gt;7)::integer&lt;&gt;(r.snapshot-&gt;i-&gt;&gt;7)::integer then raise exception '선택하지 않은 블록 상태가 변경되었습니다'; end if;
+  if (p_snapshot-&gt;i-&gt;&gt;7)::integer=0 and (p_snapshot-&gt;i-&gt;&gt;8)::integer&lt;&gt;1 then raise exception '남은 블록은 표시해야 합니다'; end if;
+  if p_outcome='safe' and (p_snapshot-&gt;i-&gt;&gt;7)::integer=1 and (p_snapshot-&gt;i-&gt;&gt;8)::integer&lt;&gt;0 then raise exception '분리 블록은 제거해야 합니다'; end if;
  end loop;
- if p_outcome=&#x27;safe&#x27; and (p_snapshot-&gt;r.move_block-&gt;&gt;7)::integer&lt;&gt;1 then raise exception &#x27;선택 블록이 분리되지 않았습니다&#x27;; end if;
+ if p_outcome='safe' and (p_snapshot-&gt;r.move_block-&gt;&gt;7)::integer&lt;&gt;1 then raise exception '선택 블록이 분리되지 않았습니다'; end if;
  actor:=r.members-&gt;r.turn_index;
- rec:=jsonb_build_object(&#x27;name&#x27;,actor-&gt;&gt;&#x27;name&#x27;,&#x27;index&#x27;,r.turn_index,&#x27;turn&#x27;,r.turn_no,&#x27;type&#x27;,p_outcome);
+ rec:=jsonb_build_object('name',actor-&gt;&gt;'name','index',r.turn_index,'turn',r.turn_no,'type',p_outcome);
  new_turn:=r.turn_index; new_no:=r.turn_no; new_pose:=p_snapshot;
- if p_outcome=&#x27;collapse&#x27; then
+ if p_outcome='collapse' then
   award:=r.penalties-&gt;&gt;(floor(random()*jsonb_array_length(r.penalties))::integer);
-  w:=rec||jsonb_build_object(&#x27;award&#x27;,award);
-  rec:=rec||jsonb_build_object(&#x27;text&#x27;,award);
-  new_stage:=&#x27;over&#x27;;
+  w:=rec||jsonb_build_object('award',award);
+  rec:=rec||jsonb_build_object('text',award);
+  new_stage:='over';
  else
-  rec:=rec||jsonb_build_object(&#x27;text&#x27;,((r.move_block/3)+1)::text||&#x27;층 블록 · 안전하게 분리 완료&#x27;);
+  rec:=rec||jsonb_build_object('text',((r.move_block/3)+1)::text||'층 블록 · 안전하게 분리 완료');
   select max((ordinality-1)/3) into top_layer from jsonb_array_elements(new_pose) with ordinality where (value-&gt;&gt;7)::integer=0;
   select exists(select 1 from jsonb_array_elements(new_pose) with ordinality where (value-&gt;&gt;7)::integer=0 and (ordinality-1)/3&lt;top_layer) into can_play;
-  new_stage:=case when can_play then &#x27;ready&#x27; else &#x27;complete&#x27; end;
-  if new_stage=&#x27;ready&#x27; then new_turn:=(r.turn_index+1)%jsonb_array_length(r.members);new_no:=r.turn_no+1; end if;
+  new_stage:=case when can_play then 'ready' else 'complete' end;
+  if new_stage='ready' then new_turn:=(r.turn_index+1)%jsonb_array_length(r.members);new_no:=r.turn_no+1; end if;
  end if;
  update public.jenga_rooms_v1 set stage=new_stage,turn_index=new_turn,turn_no=new_no,snapshot=new_pose,frame=null,move_id=null,move_block=null,direction=null,history=history||jsonb_build_array(rec),winner=w,
-  last_event=case p_outcome when &#x27;collapse&#x27; then &#x27;탑 붕괴 · 최종 내기 당첨 1명&#x27; else &#x27;안전 통과&#x27; end,revision=revision+1,updated_at=now() where code=r.code returning * into r;
+  last_event=case p_outcome when 'collapse' then '탑 붕괴 · 최종 내기 당첨 1명' else '안전 통과' end,revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 create or replace function public.jenga_v1_lobby(p_code text,p_driver uuid)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage=&#x27;closed&#x27; then raise exception &#x27;종료된 방입니다&#x27;; end if;
- update public.jenga_rooms_v1 set stage=&#x27;lobby&#x27;,turn_index=0,turn_no=1,snapshot=null,frame=null,move_id=null,move_block=null,direction=null,history=&#x27;[]&#x27;,winner=null,last_event=&#x27;대기실&#x27;,revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ if r.stage='closed' then raise exception '종료된 방입니다'; end if;
+ update public.jenga_rooms_v1 set stage='lobby',turn_index=0,turn_no=1,snapshot=null,frame=null,move_id=null,move_block=null,direction=null,history='[]',winner=null,last_event='대기실',revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 create or replace function public.jenga_v1_kick(p_code text,p_driver uuid,p_member uuid)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; roster jsonb;
 begin
  r:=public.jenga_v1_host(p_code,p_driver);
- if r.stage&lt;&gt;&#x27;lobby&#x27; or p_member is null or p_member=r.host_id then raise exception &#x27;대기실에서 다른 참가자만 제외할 수 있습니다&#x27;; end if;
- select coalesce(jsonb_agg(value order by ordinality),&#x27;[]&#x27;::jsonb) into roster from jsonb_array_elements(r.members) with ordinality where value-&gt;&gt;&#x27;id&#x27;&lt;&gt;p_member::text;
+ if r.stage&lt;&gt;'lobby' or p_member is null or p_member=r.host_id then raise exception '대기실에서 다른 참가자만 제외할 수 있습니다'; end if;
+ select coalesce(jsonb_agg(value order by ordinality),'[]'::jsonb) into roster from jsonb_array_elements(r.members) with ordinality where value-&gt;&gt;'id'&lt;&gt;p_member::text;
  update public.jenga_rooms_v1 set members=roster,revision=revision+1,updated_at=now() where code=r.code returning * into r;
  return to_jsonb(r);
 end $$;
 create or replace function public.jenga_v1_leave(p_code text,p_driver uuid)
-returns jsonb language plpgsql security definer set search_path=&#x27;&#x27; as $$
+returns jsonb language plpgsql security definer set search_path='' as $$
 declare r public.jenga_rooms_v1; roster jsonb;
 begin
  r:=public.jenga_v1_member(p_code);
  if r.host_id=auth.uid() then
-  if r.driver is distinct from p_driver then raise exception &#x27;현재 방장 제어권이 없습니다&#x27;; end if;
-  update public.jenga_rooms_v1 set stage=&#x27;closed&#x27;,frame=null,last_event=&#x27;방장 방 종료&#x27;,revision=revision+1,updated_at=now() where code=r.code returning * into r;
- elsif r.stage=&#x27;lobby&#x27; then
-  select jsonb_agg(value order by ordinality) into roster from jsonb_array_elements(r.members) with ordinality where value-&gt;&gt;&#x27;id&#x27;&lt;&gt;auth.uid()::text;
+  if r.driver is distinct from p_driver then raise exception '현재 방장 제어권이 없습니다'; end if;
+  update public.jenga_rooms_v1 set stage='closed',frame=null,last_event='방장 방 종료',revision=revision+1,updated_at=now() where code=r.code returning * into r;
+ elsif r.stage='lobby' then
+  select jsonb_agg(value order by ordinality) into roster from jsonb_array_elements(r.members) with ordinality where value-&gt;&gt;'id'&lt;&gt;auth.uid()::text;
   update public.jenga_rooms_v1 set members=roster,revision=revision+1,updated_at=now() where code=r.code returning * into r;
  end if;
  -- 진행 중 참가자는 자리 유지: 같은 브라우저로 재접속 가능.
@@ -422,10 +421,10 @@ revoke execute on function public.jenga_v1_member(text),public.jenga_v1_host(tex
 revoke execute on function public.jenga_v1_create(text,uuid),public.jenga_v1_join(text,text,uuid),public.jenga_v1_start(text,uuid,boolean,jsonb),public.jenga_v1_ready(text,uuid,integer,jsonb),public.jenga_v1_move(text,integer,integer,integer,integer),public.jenga_v1_frame(text,uuid,integer,uuid,jsonb),public.jenga_v1_finish(text,uuid,integer,uuid,text,jsonb),public.jenga_v1_lobby(text,uuid),public.jenga_v1_kick(text,uuid,uuid),public.jenga_v1_leave(text,uuid) from public,anon,authenticated;
 grant execute on function public.jenga_v1_create(text,uuid),public.jenga_v1_join(text,text,uuid),public.jenga_v1_start(text,uuid,boolean,jsonb),public.jenga_v1_ready(text,uuid,integer,jsonb),public.jenga_v1_move(text,integer,integer,integer,integer),public.jenga_v1_frame(text,uuid,integer,uuid,jsonb),public.jenga_v1_finish(text,uuid,integer,uuid,text,jsonb),public.jenga_v1_lobby(text,uuid),public.jenga_v1_kick(text,uuid,uuid),public.jenga_v1_leave(text,uuid) to authenticated;
 do $$ begin
- if not exists(select 1 from pg_publication where pubname=&#x27;supabase_realtime&#x27;) then
-  raise exception &#x27;supabase_realtime publication이 없습니다. Supabase 프로젝트를 확인하세요&#x27;;
+ if not exists(select 1 from pg_publication where pubname='supabase_realtime') then
+  raise exception 'supabase_realtime publication이 없습니다. Supabase 프로젝트를 확인하세요';
  end if;
- if not exists(select 1 from pg_publication_tables where pubname=&#x27;supabase_realtime&#x27; and schemaname=&#x27;public&#x27; and tablename=&#x27;jenga_rooms_v1&#x27;) then
+ if not exists(select 1 from pg_publication_tables where pubname='supabase_realtime' and schemaname='public' and tablename='jenga_rooms_v1') then
   alter publication supabase_realtime add table public.jenga_rooms_v1;
  end if;
 end $$;
@@ -439,103 +438,103 @@ commit;
    <p>Edge Functions → Deploy a new function / Editor에서 이름을 <b>jenga-game</b>으로 입력하고 아래 서버 코드를 <code>index.ts</code>에 붙여넣어 배포합니다.</p>
    <ol><li>함수 Details/Settings에서 Verify JWT(또는 Verify JWT with legacy secret) 옵션을 <b>OFF</b>로 설정합니다. CLI 사용 시 <code>supabase functions deploy jenga-game --no-verify-jwt</code>.</li><li>서버 코드가 로그인 사용자 JWT를 Auth에서 검증하고, 동일 토큰으로 허용된 젠가 RPC만 호출합니다. 데이터베이스 RLS와 순번 검사는 그대로 유지됩니다.</li><li>함수 URL을 복사합니다: <code>https://프로젝트ID.supabase.co/functions/v1/jenga-game</code>.</li></ol>
    <div class="onlineActions"><button id="copyEdge" class="primary">서버 코드 복사</button><button id="downloadEdge">index.ts 저장</button><button id="showEdge" aria-expanded="false">코드 보기</button></div>
-   <textarea id="edgeCode" readonly rows="12" hidden spellcheck="false" aria-label="Edge Function 서버 코드">// jenga-game | Supabase Edge Function
+   <textarea id="edgeCode" readonly="" rows="12" hidden="" spellcheck="false" aria-label="Edge Function 서버 코드">// jenga-game | Supabase Edge Function
 // Verify JWT gateway: OFF (공개 연결 진단 및 OPTIONS용).
 // 게임 POST는 Auth에서 사용자 JWT를 검증한 뒤, 동일 JWT와 공개키로 DB RPC를 호출합니다.
 // service_role / secret key는 사용하지 않습니다. SQL RLS와 RPC의 권한 검사는 그대로 작동합니다.
-const VERSION = &quot;jenga-edge-v1&quot;;
-const OPS = new Set([&quot;create&quot;,&quot;join&quot;,&quot;start&quot;,&quot;ready&quot;,&quot;move&quot;,&quot;frame&quot;,&quot;finish&quot;,&quot;lobby&quot;,&quot;kick&quot;,&quot;leave&quot;]);
+const VERSION = "jenga-edge-v1";
+const OPS = new Set(["create","join","start","ready","move","frame","finish","lobby","kick","leave"]);
 const MAX_BODY = 64 * 1024;
 const validTokens = new Map&lt;string, number&gt;();
 function publicKey(): string {
-  const override = Deno.env.get(&quot;JENGA_PUBLIC_KEY&quot;) || &quot;&quot;;
+  const override = Deno.env.get("JENGA_PUBLIC_KEY") || "";
   if (override) return override;
   try {
-    const keys = JSON.parse(Deno.env.get(&quot;SUPABASE_PUBLISHABLE_KEYS&quot;) || &quot;{}&quot;);
-    if (typeof keys.default === &quot;string&quot;) return keys.default;
+    const keys = JSON.parse(Deno.env.get("SUPABASE_PUBLISHABLE_KEYS") || "{}");
+    if (typeof keys.default === "string") return keys.default;
   } catch { /* legacy project fallback */ }
-  return Deno.env.get(&quot;SUPABASE_ANON_KEY&quot;) || &quot;&quot;;
+  return Deno.env.get("SUPABASE_ANON_KEY") || "";
 }
 function isPublicKey(key: string): boolean {
   if (/^sb_publishable_[A-Za-z0-9_-]+$/.test(key)) return true;
   try {
-    const parts = key.split(&quot;.&quot;);
+    const parts = key.split(".");
     if (parts.length !== 3) return false;
-    return JSON.parse(atob(parts[1].replace(/-/g,&quot;+&quot;).replace(/_/g,&quot;/&quot;))).role === &quot;anon&quot;;
+    return JSON.parse(atob(parts[1].replace(/-/g,"+").replace(/_/g,"/"))).role === "anon";
   } catch { return false; }
 }
 function allowedOrigin(origin: string | null): boolean {
-  const list = (Deno.env.get(&quot;JENGA_ALLOWED_ORIGIN&quot;) || &quot;&quot;).split(&quot;,&quot;).map(x =&gt; x.trim()).filter(Boolean);
+  const list = (Deno.env.get("JENGA_ALLOWED_ORIGIN") || "").split(",").map(x =&gt; x.trim()).filter(Boolean);
   // 정확한 HTTPS origin만 허용; wildcard, null 및 경로가 있는 주소 금지.
-  if (!origin || !origin.startsWith(&quot;https://&quot;)) return false;
+  if (!origin || !origin.startsWith("https://")) return false;
   try { if (new URL(origin).origin !== origin) return false; } catch { return false; }
   return list.includes(origin);
 }
 function corsHeaders(origin: string): Record&lt;string,string&gt; {
   return {
-    &quot;Access-Control-Allow-Origin&quot;: origin,
-    &quot;Access-Control-Allow-Methods&quot;: &quot;GET, POST, OPTIONS&quot;,
-    &quot;Access-Control-Allow-Headers&quot;: &quot;authorization, apikey, content-type, x-client-info&quot;,
-    &quot;Access-Control-Max-Age&quot;: &quot;600&quot;,
-    &quot;Vary&quot;: &quot;Origin&quot;
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
+    "Access-Control-Max-Age": "600",
+    "Vary": "Origin"
   };
 }
 function json(payload: unknown, status: number, cors: Record&lt;string,string&gt; = {}): Response {
-  return new Response(JSON.stringify(payload),{status,headers:{...cors,&quot;Content-Type&quot;:&quot;application/json; charset=utf-8&quot;,&quot;Cache-Control&quot;:&quot;no-store&quot;}});
+  return new Response(JSON.stringify(payload),{status,headers:{...cors,"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 }
 async function verifyUser(url: string,key: string,token: string): Promise&lt;boolean&gt; {
   // API 게이트웨이가 꺼져 있어도 여기에서 실제 로그인 사용자 토큰을 검사합니다.
   // 위치 프레임이 자주 전송되므로 짧게 캐시하며, PostgreSQL은 각 RPC JWT를 별도로 검사합니다.
   const now = Date.now();
   if ((validTokens.get(token) || 0) &gt; now) return true;
-  const res = await fetch(url+&quot;/auth/v1/user&quot;,{
-    headers:{apikey:key,Authorization:&quot;Bearer &quot;+token}
+  const res = await fetch(url+"/auth/v1/user",{
+    headers:{apikey:key,Authorization:"Bearer "+token}
   });
   if (!res.ok) return false;
   const user = await res.json();
-  if (typeof user?.id !== &quot;string&quot; || !user.id) return false;
+  if (typeof user?.id !== "string" || !user.id) return false;
   for(const [k,expires] of validTokens) if(expires&lt;=now) validTokens.delete(k);
   if(validTokens.size&gt;=64) validTokens.delete(validTokens.keys().next().value!);
   validTokens.set(token,now+20_000);
   return true;
 }
 Deno.serve(async (req: Request) =&gt; {
-  const origin = req.headers.get(&quot;origin&quot;);
-  if (!allowedOrigin(origin)) return json({error:&quot;Origin not allowed. Configure JENGA_ALLOWED_ORIGIN.&quot;},403);
+  const origin = req.headers.get("origin");
+  if (!allowedOrigin(origin)) return json({error:"Origin not allowed. Configure JENGA_ALLOWED_ORIGIN."},403);
   const cors = corsHeaders(origin!);
-  if (req.method === &quot;OPTIONS&quot;) return new Response(null,{status:204,headers:cors});
-  const project = (Deno.env.get(&quot;SUPABASE_URL&quot;) || &quot;&quot;).replace(/\/+$/,&quot;&quot;);
+  if (req.method === "OPTIONS") return new Response(null,{status:204,headers:cors});
+  const project = (Deno.env.get("SUPABASE_URL") || "").replace(/\/+$/,"");
   const key = publicKey();
-  if (!project || !isPublicKey(key)) return json({error:&quot;Supabase 공개키/프로젝트 환경 설정을 확인하세요.&quot;},503,cors);
+  if (!project || !isPublicKey(key)) return json({error:"Supabase 공개키/프로젝트 환경 설정을 확인하세요."},503,cors);
   // GET은 연결·CORS 진단용이며 게임 데이터에는 접근하지 않습니다.
-  if (req.method === &quot;GET&quot;) return json({ok:true,version:VERSION},200,cors);
-  if (req.method !== &quot;POST&quot;) return json({error:&quot;Method not allowed&quot;},405,cors);
-  const auth = req.headers.get(&quot;authorization&quot;) || &quot;&quot;;
+  if (req.method === "GET") return json({ok:true,version:VERSION},200,cors);
+  if (req.method !== "POST") return json({error:"Method not allowed"},405,cors);
+  const auth = req.headers.get("authorization") || "";
   const match = /^Bearer ([A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+)$/i.exec(auth);
-  if(!match || match[1].length&gt;8192) return json({error:&quot;로그인 사용자 JWT가 필요합니다.&quot;},401,cors);
-  if(!/^application\/json(?:;|$)/i.test(req.headers.get(&quot;content-type&quot;)||&quot;&quot;))return json({error:&quot;JSON 요청만 허용됩니다.&quot;},415,cors);
-  if(Number(req.headers.get(&quot;content-length&quot;)||0)&gt;MAX_BODY)return json({error:&quot;요청 크기 초과&quot;},413,cors);
+  if(!match || match[1].length&gt;8192) return json({error:"로그인 사용자 JWT가 필요합니다."},401,cors);
+  if(!/^application\/json(?:;|$)/i.test(req.headers.get("content-type")||""))return json({error:"JSON 요청만 허용됩니다."},415,cors);
+  if(Number(req.headers.get("content-length")||0)&gt;MAX_BODY)return json({error:"요청 크기 초과"},413,cors);
   try {
     const raw = await req.text();
-    if(new TextEncoder().encode(raw).length&gt;MAX_BODY)return json({error:&quot;요청 크기 초과&quot;},413,cors);
+    if(new TextEncoder().encode(raw).length&gt;MAX_BODY)return json({error:"요청 크기 초과"},413,cors);
     let body;
-    try{body=JSON.parse(raw);}catch{return json({error:&quot;JSON 형식 오류&quot;},400,cors);}
-    if (!body || !OPS.has(body.action) || !body.params || typeof body.params!==&quot;object&quot; || Array.isArray(body.params))
-      return json({error:&quot;허용되지 않은 게임 작업입니다.&quot;},400,cors);
-    if(!await verifyUser(project,key,match[1]))return json({error:&quot;로그인 세션이 만료되었거나 유효하지 않습니다.&quot;},401,cors);
+    try{body=JSON.parse(raw);}catch{return json({error:"JSON 형식 오류"},400,cors);}
+    if (!body || !OPS.has(body.action) || !body.params || typeof body.params!=="object" || Array.isArray(body.params))
+      return json({error:"허용되지 않은 게임 작업입니다."},400,cors);
+    if(!await verifyUser(project,key,match[1]))return json({error:"로그인 세션이 만료되었거나 유효하지 않습니다."},401,cors);
     // 작업 명칭은 위의 명시적 허용 목록에서만 선택됩니다. 사용자 토큰을 그대로 전달합니다.
-    const upstream = await fetch(project+&quot;/rest/v1/rpc/jenga_v1_&quot;+body.action,{
-      method:&quot;POST&quot;,headers:{apikey:key,Authorization:&quot;Bearer &quot;+match[1],&quot;Content-Type&quot;:&quot;application/json&quot;},body:JSON.stringify(body.params)
+    const upstream = await fetch(project+"/rest/v1/rpc/jenga_v1_"+body.action,{
+      method:"POST",headers:{apikey:key,Authorization:"Bearer "+match[1],"Content-Type":"application/json"},body:JSON.stringify(body.params)
     });
     const text = await upstream.text();
     let data;
     try{data=JSON.parse(text);}catch{data=null;}
-    if(!upstream.ok)return json({error:typeof data?.message===&quot;string&quot;?data.message:&quot;Supabase RPC 실패 (&quot;+upstream.status+&quot;)&quot;},upstream.status&gt;=400&amp;&amp;upstream.status&lt;=599?upstream.status:502,cors);
-    if(text&amp;&amp;data===null&amp;&amp;text.trim()!==&quot;null&quot;)return json({error:&quot;DB 응답 형식 오류&quot;},502,cors);
+    if(!upstream.ok)return json({error:typeof data?.message==="string"?data.message:"Supabase RPC 실패 ("+upstream.status+")"},upstream.status&gt;=400&amp;&amp;upstream.status&lt;=599?upstream.status:502,cors);
+    if(text&amp;&amp;data===null&amp;&amp;text.trim()!=="null")return json({error:"DB 응답 형식 오류"},502,cors);
     return json({data},200,cors);
   }catch(err){
-    console.error(&quot;jenga-edge request failed:&quot;,err instanceof Error?err.name:&quot;unknown&quot;);
-    return json({error:&quot;게임 서버 요청 실패. Supabase 함수 로그를 확인하세요.&quot;},502,cors);
+    console.error("jenga-edge request failed:",err instanceof Error?err.name:"unknown");
+    return json({error:"게임 서버 요청 실패. Supabase 함수 로그를 확인하세요."},502,cors);
   }
 });
 </textarea>
@@ -615,9 +614,9 @@ const loading=$('loading');
 // Capture pristine source before 3D initialization for downloading a preconfigured standalone index.html.
 const originalPageMarkup=document.documentElement.outerHTML;
 // 배포에 포함 가능한 공개 설정만 기록합니다. Secret/service_role 키는 금지.
-const DEPLOY_SUPABASE_URL = "https://YOUR_PROJECT_REF.supabase.co";
-const DEPLOY_SUPABASE_KEY = "YOUR_PUBLISHABLE_KEY";
-const DEPLOY_EDGE_URL = "";
+const DEPLOY_SUPABASE_URL = "https://ccvcactosfijknwdpecj.supabase.co";
+const DEPLOY_SUPABASE_KEY = "sb_publishable_yYV7hvb8BaDG_N4BcAJpUA_ciAzpvKc";
+const DEPLOY_EDGE_URL = "https://ccvcactosfijknwdpecj.supabase.co/functions/v1/jenga-game";
 let setupLocked=()=>false, gameReady=false;
 function setupRead(key,fallback=''){try{return localStorage.getItem(key)??fallback}catch{return fallback}}
 function setupStore(key,value){try{localStorage.setItem(key,value)}catch{}}
@@ -1516,4 +1515,5 @@ function loop(now){
 
 resetGame();initOnline();clearTimeout(bootTimer);loading.hidden=true;requestAnimationFrame(loop);
 }catch(err){clearTimeout(bootTimer);console.error('젠가 초기화 실패:',err);loading.querySelector('b').textContent='3D 게임을 실행할 수 없습니다';loading.querySelector('p').textContent='WebGL 지원 여부를 확인하고 Chrome 또는 Edge에서 다시 열어 주세요.';$('retry').hidden=false;for(const id of ['settings','reset','camera','sound','panMode','shuffle','onlineButton'])$(id).disabled=true;}
-</script></body></html>
+</script>
+</body></html>
