@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>3D 젠가 ONLINE — 최종 내기 당첨 · 온라인 연결 설정</title>
+<title>3D 젠가 ONLINE — 최종 내기 당첨 · 온라인 연결 설정 (R3)</title>
 <style>
 :root{color-scheme:dark;--bg:#10151f;--panel:#1a2230;--line:#303c50;--muted:#aebacc;--gold:#e9bf85;--red:#ff7884;--white:#e4eaf3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f4f6fa;font:15px/1.5 system-ui,-apple-system,'Malgun Gothic',sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit;background:#273347;border:1px solid #40516a;border-radius:10px;padding:10px 14px;font-weight:700;touch-action:manipulation}button:hover{background:#35445b}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:#e9bf85;color:#21170e;border-color:#e9bf85}.primary:hover{background:#f6d6a6}.shell{max-width:1200px;margin:auto;padding:20px 20px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.eyebrow{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:800}h1{font-size:clamp(23px,4vw,34px);line-height:1.2;margin:4px 0}.sub{color:var(--muted);font-size:12px}.actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:12px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:10px 14px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:25px;font-variant-numeric:tabular-nums;line-height:1.25}.stat strong span{font-size:13px;color:var(--muted)}.red{color:var(--red)}.white{color:var(--white)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:12px}.stage{position:relative;height:clamp(470px,68vh,760px);min-width:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#344256,#131b28 72%)}#view{position:absolute;inset:0;touch-action:none}#view canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}.stageTop{position:absolute;inset:12px 12px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none;align-items:flex-start}.pill{border:1px solid #ffffff24;background:#141c2bdf;border-radius:12px;padding:9px 12px;max-width:78%;backdrop-filter:blur(8px)}.pill b{display:block;font-size:16px;color:var(--gold)}.pill small{color:#c4d0de;font-size:12px}.stageTop button{pointer-events:auto;font-size:12px}.stageBottom{position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:center;pointer-events:none}.hint{padding:7px 12px;border-radius:20px;background:#101722d9;color:#d3dbe8;font-size:12px;text-align:center}.side{display:flex;flex-direction:column;gap:10px;min-width:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.panel h2{font-size:15px;margin:0 0 9px}.panel p{font-size:13px;color:var(--muted);margin:5px 0}.legend{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:13px}.dot{width:10px;height:10px;border-radius:50%;flex:none}.legend span:last-child{margin-left:auto;color:var(--muted)}#history{list-style:none;padding:0;margin:0;max-height:270px;overflow:auto}#history li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}#history li:last-child{border:0}#history small{display:block;color:var(--muted)}.players{display:flex;flex-wrap:wrap;gap:5px}.player{border:1px solid var(--line);border-radius:7px;padding:4px 8px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.player.active{border-color:var(--gold);color:var(--gold)}.foot{color:var(--muted);font-size:12px;margin:10px 2px}.overlay{position:fixed;inset:0;z-index:20;background:#080c14cc;display:grid;place-items:center;padding:16px;backdrop-filter:blur(7px)}[hidden]{display:none!important}.modal{width:min(100%,550px);max-height:90dvh;overflow:auto;background:#1b2636;border:1px solid #43526b;border-radius:20px;padding:22px;box-shadow:0 24px 90px #0008;position:relative}.modal h2{margin:0 0 10px;font-size:23px}.modal h3{font-size:14px;margin:16px 0 7px}.modal p{color:var(--muted);margin:7px 0}.modalHead{display:flex;align-items:center;justify-content:space-between;gap:10px}.modalHead button{padding:5px 10px}.edit{display:flex;gap:7px;margin:6px 0}.edit input{flex:1;min-width:0}input,textarea{color:#f4f6fa;background:#111a28;border:1px solid #445169;border-radius:8px;padding:9px 11px;width:100%}textarea{resize:vertical;min-height:65px}.formActions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.error{color:#ff9a9a!important}.result{text-align:center;overflow:hidden;--prize:#e4eaf3;border-color:var(--prize);max-width:460px}.result .type{font-size:15px;letter-spacing:.12em;color:var(--prize);font-weight:800}.result h2{font-size:clamp(24px,6vw,36px);overflow-wrap:anywhere;color:var(--prize);margin:8px 0}.result .award{font-size:clamp(19px,5vw,27px);color:#fff;font-weight:800;overflow-wrap:anywhere}.result button{margin-top:15px;width:100%}.model3d{height:130px;display:grid;place-items:center;perspective:550px;margin:10px auto}.cube{width:132px;height:43px;position:relative;transform-style:preserve-3d;animation:spin 3s linear infinite;color:var(--prize)}.cube i{position:absolute;display:block;background:currentColor;border:1px solid #ffffff55;box-shadow:inset 0 0 15px #0003;border-radius:2px}.cube .front,.cube .back{width:132px;height:43px}.cube .front{transform:translateZ(21px)}.cube .back{transform:rotateY(180deg) translateZ(21px)}.cube .top,.cube .bottom{width:132px;height:42px}.cube .top{transform:rotateX(90deg) translateZ(21px)}.cube .bottom{transform:rotateX(-90deg) translateZ(21px);filter:brightness(.72)}.cube .left,.cube .right{width:42px;height:43px;left:45px}.cube .left{transform:rotateY(-90deg) translateZ(66px);filter:brightness(.7)}.cube .right{transform:rotateY(90deg) translateZ(66px);filter:brightness(.8)}@keyframes spin{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:21}.loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:22px;z-index:5;background:#172131;color:#c9d3e0}.loading b{color:white;font-size:19px}.loading button{margin:14px auto 0}.tag{font-size:11px;font-weight:800;color:var(--gold)}@media(max-width:800px){.shell{padding:12px}.layout{grid-template-columns:1fr}.stage{height:clamp(420px,65dvh,670px)}.side{display:grid;grid-template-columns:1fr 1fr}.side .panel:last-child{grid-column:1/-1}.stat{padding:8px 10px}.stat strong{font-size:22px}.actions button{font-size:12px;padding:8px 10px}}@media(max-width:480px){header{align-items:flex-start;flex-direction:column;gap:8px}.actions{justify-content:flex-start}.stage{height:clamp(380px,59dvh,590px)}.stat small{font-size:11px}.stat strong{font-size:20px}.stat{padding:8px}.stats{gap:5px}.side{gap:7px}.panel{padding:10px}.pill{padding:7px 9px}.pill b{font-size:14px}.pill small{font-size:11px}.hint{font-size:11px}}@media(prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-22deg) rotateY(25deg)}}
 
@@ -47,7 +47,7 @@ html.game-fullscreen .stage{height:max(340px,calc(100dvh - 172px))}
 .guideModal{width:min(860px,calc(100vw - 28px));max-height:88dvh;overflow:auto}.guideModal h3{margin-top:24px;border-top:1px solid #3c4a60;padding-top:12px;color:var(--gold)}.guideModal li{padding:3px 0;color:#dbe6f4}.guideModal a{color:#9bc8ff}.guideModal ol,.guideModal ul{padding-left:21px}.guideModal pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111927;border:1px solid #3c4a60;border-radius:8px;padding:11px;font-size:12px}.guideModal textarea{width:100%;font-family:ui-monospace,monospace;font-size:11px;resize:vertical;white-space:pre;overflow:auto;margin-top:8px}.guideLinks{display:flex;flex-wrap:wrap;gap:12px}.flowStrip{display:flex;align-items:center;justify-content:space-between;gap:5px;background:#111b2a;border:1px solid #3c4a60;border-radius:10px;padding:12px;text-align:center}.flowStrip span{flex:1;font-weight:800;color:#e1ebf8}.flowStrip small{font-weight:500;font-size:11px;color:#a9b9cd}.flowStrip b{color:var(--gold)}
 #guideOverlay{z-index:35}#onlineOverlay{z-index:32}
 #blockChoice,#kickSelect{background:#121c2a;color:#e6eef9;border:1px solid #40516a;border-radius:8px;padding:7px 9px;max-width:220px}
-.blockPicker{border-top:1px solid #40546e;padding-top:8px}.blockPicker label,.blockPicker small{font-size:12px;color:#becce0}.blockPicker select{min-width:135px;max-width:100%}.blockPicker small{flex-basis:auto}
+.onlineDiagnostic{font-size:12px;color:#b5c8e0}.onlineDiagnostic summary{cursor:pointer}.onlineDiagnostic pre{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere;background:#111a27;padding:8px;border-radius:8px}.onlineDiagnostic button{font-size:12px;padding:6px 9px}.testTab{font-size:13px;color:#e5ebf4;margin-top:12px}.tabNote{font-size:12px!important;color:#b5c8e0!important}.blockPicker{border-top:1px solid #40546e;padding-top:8px}.blockPicker label,.blockPicker small{font-size:12px;color:#becce0}.blockPicker select{min-width:135px;max-width:100%}.blockPicker small{flex-basis:auto}
 @media(max-width:800px){.onlineOptions{grid-template-columns:1fr}.onlineTop,.onlineMiddle{gap:7px}.onlinePanel{padding:10px}.onlineActions button{padding:6px 9px}}
 @media(max-width:480px){.flowStrip{padding:7px;gap:3px}.flowStrip span{font-size:12px}.flowStrip small{font-size:9px}.guideModal{padding:15px}.roomInfo strong{font-size:18px}.onlinePanel{gap:6px}.connectButtons{grid-template-columns:1fr}}
 html.game-fullscreen .onlinePanel~.layout{min-height:0}
@@ -134,13 +134,14 @@ THE SOFTWARE.
 <body><main class="shell">
 <header><div><div class="eyebrow">3D JENGA · LOCAL / ONLINE</div><h1>3D 젠가 <span style="color:var(--gold)">·</span> 내기 당첨</h1><div class="sub">탑을 무너뜨린 마지막 참가자 1인만 당첨!</div></div><div class="actions"><button id="onlineButton" class="primary">온라인 멀티</button><button id="guideButton">배포 가이드</button><button id="fullscreen" type="button" aria-pressed="false">전체화면 켜기</button><button id="panMode" type="button" aria-pressed="false" title="켜면 한 손가락 또는 마우스 왼쪽 드래그로 시점을 이동합니다.">시점 이동</button><button id="sound" aria-pressed="true">소리 켜짐</button><button id="settings">게임 설정</button><button id="reset" class="primary">새로 쌓기</button></div></header>
 <section id="onlinePanel" class="onlinePanel" hidden aria-label="온라인 게임 방">
- <div class="onlineTop"><div class="roomInfo"><span class="onlineLabel">온라인 방</span><strong id="roomCode">--------</strong><span id="onlineRole" class="onlineChip"></span><span id="onlineRound" class="onlineChip"></span><span id="netState" class="netState"></span></div>
+ <div class="onlineTop"><div class="roomInfo"><span class="onlineLabel">온라인 방 · R3</span><strong id="roomCode">--------</strong><span id="onlineRole" class="onlineChip"></span><span id="onlineRound" class="onlineChip"></span><span id="netState" class="netState"></span></div>
  <div class="onlineActions"><button id="copyRoom">코드 복사</button><button id="copyInvite">초대 링크</button><button id="manualRefresh" title="서버 상태 다시 조회">동기화</button><button id="leaveRoom">나가기</button></div></div>
  <div class="onlineMiddle"><strong id="onlineStage" role="status"></strong><div class="onlineActions"><button id="startOnline" class="primary" hidden>게임 시작</button><button id="backLobby" hidden>대기실로</button><button id="reclaimHost" hidden>방장 제어권 가져오기</button></div></div>
  <div id="onlineOptions" class="onlineOptions" hidden><label for="onlinePenalty">최종 내기 (줄마다 1개)</label><textarea id="onlinePenalty" rows="2"></textarea><label class="onlineCheck"><input id="onlineRandom" type="checkbox" checked> 시작할 때 참가자 순번 랜덤 설정</label></div>
  <div id="kickWrap" class="onlineActions" hidden><select id="kickSelect" aria-label="제외할 참가자"></select><button id="kickPlayer">참가자 제외</button></div>
  <div id="blockPicker" class="onlineActions blockPicker" hidden><label for="blockChoice">블록 선택 보조</label><select id="blockChoice" aria-label="선택할 블록"></select><button id="pullChoice" class="primary" disabled>선택 블록 빼기</button><small>화면 클릭이 어려울 때 이용하세요.</small></div>
  <p id="onlineMessage" class="onlineMessage" role="status" aria-live="polite"></p>
+ <details class="onlineDiagnostic"><summary>온라인 오류 진단</summary><pre id="onlineDiagnostics" aria-live="off"></pre><button id="copyDiagnostics" type="button">진단 내용 복사</button></details>
 </section>
 
 <section class="stats" aria-label="게임 현황"><div class="stat"><small>남은 블록</small><strong id="remaining">54 <span>/ 54</span></strong></div><div class="stat"><small>안전 통과</small><strong class="white" id="safeCount">0</strong></div><div class="stat"><small>최종 내기 당첨</small><strong class="red" id="penaltyCount">미정</strong></div></section>
@@ -158,6 +159,7 @@ THE SOFTWARE.
  <label class="field">Project URL<input type="url" id="supabaseUrl" placeholder="https://프로젝트ID.supabase.co" autocomplete="off" spellcheck="false"></label>
  <label class="field">Publishable key 또는 anon key<input id="supabaseKey" placeholder="sb_publishable_..." autocomplete="off" spellcheck="false"></label>
  <label class="field">Edge Function URL (직접 연결은 비워둠)<input id="supabaseEdge" type="url" placeholder="https://프로젝트ID.supabase.co/functions/v1/jenga-game" autocomplete="off" spellcheck="false"></label><p>Edge 주소가 있으면 게임 명령을 Edge Function으로 전송합니다. 기존 직접 RPC 연결은 주소를 비운 상태에서만 사용합니다.</p><p class="caution">Secret key, service_role key는 절대 입력하거나 GitHub에 올리지 마세요.</p><button id="exportDeploy" type="button" class="wideButton">설정 적용 · 배포용 index.html 저장</button><p>프로젝트 URL, 공개키, Edge 주소를 적용한 새 HTML 파일을 내려받습니다. 이 버튼은 Supabase에 접속하지 않고도 사용할 수 있습니다.</p></details>
+ <label class="onlineCheck testTab"><input id="separateTab" type="checkbox"> 이 탭을 별도 참가자로 연결 (한 PC에서 2인 테스트)</label><p class="tabNote">기본은 동일 브라우저 로그인 유지. 두 번째 탭만 체크하면 다른 익명 참가자로 입장합니다.</p>
  <p id="connectMessage" class="onlineMessage" role="status"></p>
  <div class="connectButtons"><button id="createRoom" class="primary">새 방 만들기</button><button id="joinRoom">방 참가 / 재접속</button></div>
  <p>새로고침 후에도 같은 브라우저에서는 기존 이름으로 재접속할 수 있습니다. 방장은 게임 중 탭을 열어 두세요.</p>
@@ -565,7 +567,7 @@ Deno.serve(async (req: Request) =&gt; {
   <section class="installCard">
    <h3>5. 사용자 운영 안내</h3>
    <div class="operationGrid"><div><b>방장</b><ol><li>온라인 멀티 → 이름 입력 → 새 방 만들기.</li><li>초대 링크 복사 → 카카오톡 단체방 공유.</li><li>내기 내용과 랜덤 순번 설정 → 게임 시작.</li><li>방장 기기에서 탑을 계산하므로 탭을 계속 열어 둡니다. 숨겨진 탭에서도 보조 타이머로 계산하지만, 브라우저나 스마트폰이 절전 상태를 만들면 지연될 수 있습니다. 게임 중 방장 화면을 켜 두는 것을 권장합니다.</li></ol></div><div><b>참가자</b><ol><li>초대 링크 열기 → 이름 입력 → 방 참가.</li><li>내 차례에 탑을 클릭·터치하면 블록을 뺍니다. 직접 선택이 어려우면 온라인 방의 블록 번호 선택 → 선택 블록 빼기를 이용하세요. 맨 위층은 제외됩니다.</li><li>안전 통과 시 다음 순번, 탑 붕괴 시 그 차례의 1인만 내기 당첨.</li><li>재접속은 기존 브라우저·같은 방 코드 사용.</li></ol></div></div>
-   <p class="caution">2인 점검은 서로 다른 기기 또는 별도의 브라우저 프로필·시크릿 창을 이용하세요. 일반 탭끼리는 같은 익명 로그인 세션을 공유할 수 있습니다. 기존 설치를 사용 중이면 이번 수정판은 index.html만 교체하면 됩니다(SQL 및 Edge Function 변경 없음).</p><h4>배포 후 점검 체크리스트</h4>
+   <p class="caution">2인 점검은 서로 다른 기기 또는 별도의 브라우저 프로필·시크릿 창을 이용하세요. 한 PC의 두 번째 탭은 온라인 연결 창에서 ‘이 탭을 별도 참가자로 연결’에 체크하면 됩니다. 온라인 방 R3 표시를 확인하고, 오류가 남으면 온라인 오류 진단 내용을 복사해 확인하세요. 기존 설치를 사용 중이면 이번 수정판은 index.html만 교체하면 됩니다(SQL 및 Edge Function 변경 없음).</p><h4>배포 후 점검 체크리스트</h4>
    <label class="installCheck"><input type="checkbox">서로 다른 스마트폰 또는 다른 브라우저 프로필 2개에서 참가</label>
    <label class="installCheck"><input type="checkbox">방 생성·입장·랜덤 순번, 내 차례 이외 조작 차단</label>
    <label class="installCheck"><input type="checkbox">블록 위치 공유, 안전 통과·붕괴·내기 1인 판정</label>
@@ -841,7 +843,7 @@ function onlineBlockError(b){
  if(r.stage==='starting')return '방장이 탑을 준비 중입니다. 잠시 기다려 주세요.';
  if(r.stage==='moving')return '현재 블록을 빼는 중입니다. 완료 후 다음 차례를 기다려 주세요.';
  if(r.stage!=='ready')return '게임이 종료되었습니다. 새 라운드를 시작하세요.';
- if(!net.connected)return '서버 연결 확인 중입니다. 상단의 동기화를 눌러 주세요.';
+ if(!net.applied)return '서버의 확정 블록 상태를 복구하고 있습니다. 동기화를 눌러 주세요.';
  if(net.command)return '선택을 서버에 전송 중입니다. 잠시 기다려 주세요.';
  if(!myTurn())return (r.members[Number(r.turn_index)]?.name||'다른 참가자')+' 차례입니다. 내 차례를 기다려 주세요.';
  if(!poseValid(r.snapshot))return '블록 상태를 동기화 중입니다. 상단의 동기화를 눌러 주세요.';
@@ -945,7 +947,7 @@ function endPan(e){
   return true;
 }
 // 캡처 단계에서 먼저 클릭을 확정합니다. 이동 모드와 드래그·멀티터치는 추출하지 않습니다.
-window.addEventListener('pointerup',e=>{
+function completePointer(e){
   if(endPan(e))return;
   const p=pointerStart;pointers.delete(e.pointerId);
   if(panMode||!p||p.id!==e.pointerId)return;
@@ -959,7 +961,10 @@ window.addEventListener('pointerup',e=>{
    requestOnlineMove(b);
   }else if(eligible(b))startPull(b);
   else if(b&&phase==='ready'&&b.layer===topLayer())status('맨 위층은 선택할 수 없습니다. 다른 층을 선택하세요.');
-},true);
+}
+window.addEventListener('pointerup',completePointer,true);
+canvas.addEventListener('pointerup',completePointer,true);
+canvas.addEventListener('click',e=>{if(pointerStart&&!panMode)completePointer({pointerId:pointerStart.id,clientX:e.clientX,clientY:e.clientY});},true);
 window.addEventListener('pointercancel',e=>{if(endPan(e))return;pointers.delete(e.pointerId);if(pointerStart?.id===e.pointerId)pointerStart=null;clearHover();},true);
 // OrbitControls가 캡처를 해제해도 창의 pointerup까지 클릭 후보를 유지합니다.
 // 실제 취소, 드래그, 멀티터치, 흐림 이벤트에서는 별도로 후보를 제거합니다.
@@ -1101,13 +1106,17 @@ function physicsStep(){
  }
 }
 // 온라인 게임 상태: 설치 설정은 모듈 시작 시 별도로 초기화되었습니다.
+// 최초 탑 상태: 동일한 Cannon-es 초기 탑을 물리적으로 1.7167초 안정화한 54개 강체의 확정 위치·회전입니다.
+const settledInitialPose=[[-0.00047,0.49408,-1.00495,0.00016,0.00001,0.00001,1,0,1],[-0.00027,0.49389,0.00031,0.00007,-0.00015,0.00003,1,0,1],[0.00013,0.4938,1.00601,0.00005,-0.00019,-0.00002,1,0,1],[-1.00647,1.02386,0.00326,0.00009,0.70731,0.00011,0.70691,0,1],[-0.00132,1.02384,0.00268,-0.00001,0.70734,0.00013,0.70688,0,1],[1.00466,1.02392,0.00321,0,0.70707,0.00014,0.70715,0,1],[-0.00135,1.55363,-1.00195,-0.00009,0.00015,0.00008,1,0,1],[-0.00128,1.55331,0.00299,-0.00005,0.00013,0.00007,1,0,1],[-0.00112,1.55291,1.00789,0.00003,0.00013,0,1,0,1],[-1.00663,2.08308,0.00346,0.0001,0.70717,0.0001,0.70704,0,1],[-0.00145,2.08322,0.00313,0.00013,0.70718,0.00013,0.70703,0,1],[1.00359,2.08324,0.0029,0.00014,0.70717,0.00016,0.70704,0,1],[-0.0018,2.61331,-1.00131,0.00007,0.00014,0.00005,1,0,1],[-0.00153,2.61279,0.00364,0.00007,0.00013,0.00005,1,0,1],[-0.00111,2.61271,1.00869,0.00019,0.00016,0.00001,1,0,1],[-1.00677,3.14249,0.00334,0.00012,0.70726,0.00004,0.70696,0,1],[-0.00173,3.14242,0.00293,0.00009,0.70725,0.00008,0.70697,0,1],[1.00329,3.1425,0.00254,0.00006,0.70724,0.00015,0.70697,0,1],[-0.00167,3.67257,-1.00157,0.00016,0.00022,-0.00002,1,0,1],[-0.00125,3.67221,0.0034,0.00013,0.00021,-0.00004,1,0,1],[-0.00084,3.67203,1.00844,0,0.00021,-0.00005,1,0,1],[-1.00606,4.20221,0.00415,0.00016,0.70726,0.00002,0.70695,0,1],[-0.00106,4.20204,0.00374,0.00013,0.70726,0.00006,0.70695,0,1],[1.00394,4.20203,0.00331,0.0001,0.70727,0.00013,0.70694,0,1],[-0.00133,4.73225,-1.00109,0.00017,0.0002,-0.00007,1,0,1],[-0.00089,4.73189,0.00393,0.00013,0.0002,-0.00008,1,0,1],[-0.00049,4.73166,1.00897,0.00005,0.00022,-0.00008,1,0,1],[-1.00582,5.26197,0.00465,0.00017,0.70724,0.00004,0.70698,0,1],[-0.00084,5.2618,0.0041,0.00018,0.70726,0.00004,0.70695,0,1],[1.00424,5.26164,0.00372,0.00018,0.70724,0.00003,0.70697,0,1],[-0.00124,5.79207,-1.00059,0.00014,0.00022,-0.00008,1,0,1],[-0.00069,5.79177,0.00441,0.00014,0.00024,-0.00007,1,0,1],[-0.00019,5.79145,1.00948,0.00018,0.00027,-0.00008,1,0,1],[-1.00573,6.32175,0.00526,0.00023,0.7073,0.00005,0.70691,0,1],[-0.00073,6.32153,0.00466,0.00023,0.70731,0.00007,0.70691,0,1],[1.00428,6.32131,0.00415,0.00021,0.70731,0.00008,0.7069,0,1],[-0.0012,6.85171,-1.00019,0.00019,0.00027,-0.00014,1,0,1],[-0.00063,6.85132,0.00483,0.00018,0.00029,-0.00014,1,0,1],[-0.00009,6.85102,1.00983,0.00011,0.00028,-0.00014,1,0,1],[-1.00558,7.38154,0.00568,0.00023,0.70729,0.00005,0.70692,0,1],[-0.00059,7.38127,0.00509,0.00023,0.7073,0.00003,0.70691,0,1],[1.00445,7.381,0.00453,0.00023,0.70731,0.00003,0.7069,0,1],[-0.00115,7.91163,-0.99968,0.00018,0.00029,-0.00014,1,0,1],[-0.00054,7.91125,0.00535,0.00018,0.0003,-0.00014,1,0,1],[0.00006,7.91088,1.01038,0.00019,0.00031,-0.00013,1,0,1],[-1.00558,8.44145,0.00624,0.00023,0.70732,0.00005,0.7069,0,1],[-0.00058,8.44121,0.00564,0.00024,0.70732,0.00002,0.70689,0,1],[1.00442,8.44091,0.00506,0.00025,0.70732,0.00001,0.70689,0,1],[-0.00141,8.97151,-0.9994,0.00019,0.00028,-0.00015,1,0,1],[-0.00081,8.97113,0.00561,0.00019,0.00029,-0.00015,1,0,1],[-0.00022,8.97075,1.01063,0.00019,0.00028,-0.00015,1,0,1],[-1.0047,9.50143,0.00624,0.00024,0.70732,0.00003,0.7069,0,1],[0.00031,9.50113,0.00565,0.00024,0.70731,0.00003,0.7069,0,1],[1.00561,9.50084,0.00513,0.00024,0.70731,0.00003,0.7069,0,1]];
+const APP_REVISION='2026.12.24-R3';
 const net={client:null,uid:null,driver:crypto.randomUUID?crypto.randomUUID():([1e7]+-1e3+-4e3+-8e3+-1e11).replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16)),
- room:null,channel:null,poll:null,connected:false,realtime:false,command:false,pushing:false,nextPush:0,runner:null,shown:'',epoch:0,readBusy:false,lastRead:0};
+ room:null,channel:null,poll:null,connected:false,realtime:false,command:false,pushing:false,nextPush:0,runner:null,shown:'',epoch:0,readBusy:false,lastRead:0,applied:false,authScope:'',lastOp:'-',lastError:'-',lastOK:'-',lastInput:'-',lastInputAt:0};
 const online=()=>!!net.room;
 const owning=()=>online()&&net.room.host_id===net.uid&&net.room.driver===net.driver;
 const isHost=()=>online()&&net.room.host_id===net.uid;
 const myTurn=()=>online()&&net.room.members[Number(net.room.turn_index)]?.id===net.uid;
-const canPick=()=>online()&&net.connected&&!net.command&&net.room.stage==='ready'&&myTurn()&&poseValid(net.room.snapshot);
+// 실제 서버 RPC가 최종 권한을 확인하므로 조회 연결 표시가 일시적으로 끊겨도 클릭을 봉쇄하지 않습니다.
+const canPick=()=>online()&&net.applied&&!net.command&&net.room.stage==='ready'&&myTurn()&&poseValid(net.room.snapshot);
 const sameRunner=()=>net.runner&&online()&&owning()&&net.runner.round===net.room.round_no&&net.runner.stage===net.room.stage&&(net.room.stage!=='moving'||net.runner.move===net.room.move_id);
 const safeLoad=(k,f='')=>{try{return localStorage.getItem(k)||f}catch{return f}};
 const safeSave=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
@@ -1118,20 +1127,36 @@ async function connectClient(){
  const {url,key,edge}=getCredentials();
  if(edge&&location.protocol!=='https:')throw Error('Edge 온라인 게임은 허용된 Vercel HTTPS 주소에서 시작하세요. 로컬 파일에서는 연결 설정과 배포 파일 저장만 가능합니다.');
  if(!globalThis.supabase?.createClient)throw Error('Supabase SDK를 불러올 수 없습니다.');
- if(net.client&&net.uid&&net.url===url&&net.key===key){net.edge=edge;setupStore('jenga-online-edge-v1',edge);return;}
- if(net.client)await net.client.removeAllChannels().catch(()=>{});
- net.uid=null;net.client=globalThis.supabase.createClient(url,key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'jenga-online-auth-'+new URL(url).hostname},realtime:{params:{eventsPerSecond:6}}});net.url=url;net.key=key;net.edge=edge;
+ const separate=!!$('separateTab').checked;
+ let scope='shared';
+ if(separate){try{scope=sessionStorage.getItem('jenga-tab-scope-v1')||crypto.randomUUID();sessionStorage.setItem('jenga-tab-scope-v1',scope);}catch{scope=net.authScope&&net.authScope!=='shared'?net.authScope:crypto.randomUUID();}}
+ if(net.client&&net.uid&&net.url===url&&net.key===key&&net.authScope===scope){net.edge=edge;setupStore('jenga-online-edge-v1',edge);return;}
+ if(net.client)await bounded(net.client.removeAllChannels(),5000,'이전 연결 정리').catch(()=>{});
+ if(net.client)try{net.client.auth.stopAutoRefresh()}catch{}
+ net.uid=null;net.authScope=scope;
+ // 기본은 기존 계정 유지. 사용자가 선택한 경우에만 이 탭에 별도 익명 로그인·세션을 만듭니다.
+ const auth={persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'jenga-online-auth-'+new URL(url).hostname+(separate?'-tab-'+scope:'')};
+ if(separate){try{auth.storage=sessionStorage;}catch{auth.persistSession=false;}}
+ net.client=globalThis.supabase.createClient(url,key,{auth,realtime:{params:{eventsPerSecond:6}}});net.url=url;net.key=key;net.edge=edge;
  // 익명 로그인도 로그인된 사용자( authenticated )로 처리되어 RLS 및 RPC 검사를 받습니다.
- const {data,error}=await net.client.auth.getSession();
+ const {data,error}=await bounded(net.client.auth.getSession(),12000,'로그인 확인');
  if(error)throw error;
  let session=data.session;
- if(!session){const signed=await net.client.auth.signInAnonymously();if(signed.error)throw signed.error;session=signed.data.session;}
+ if(!session){const signed=await bounded(net.client.auth.signInAnonymously(),15000,'익명 로그인');if(signed.error)throw signed.error;session=signed.data.session;}
  if(!session?.user?.id)throw Error('익명 로그인 세션을 만들지 못했습니다.');
  net.uid=session.user.id;
  safeSave('jenga-online-url-v1',url);safeSave('jenga-online-key-v1',key);safeSave('jenga-online-edge-v1',edge);
 }
+function bounded(task,ms,label){
+ let timer;return Promise.race([Promise.resolve(task),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error(label+' 응답 시간 초과 · 동기화 후 다시 시도하세요.')),ms);})]).finally(()=>clearTimeout(timer));
+}
+function boundedQuery(query,ms,label){
+ const controller=new AbortController();let timer=setTimeout(()=>controller.abort(),ms);
+ const request=typeof query.abortSignal==='function'?query.abortSignal(controller.signal):query;
+ return bounded(request,ms+250,label).finally(()=>clearTimeout(timer));
+}
 async function callEdgeRPC(name,params){
- const {data,error}=await net.client.auth.getSession();
+ const {data,error}=await bounded(net.client.auth.getSession(),10000,'로그인 토큰 확인');
  if(error||!data.session?.access_token)throw Error('로그인 세션이 만료되었습니다. 방에 다시 연결하세요.');
  const token=data.session.access_token,controller=new AbortController();
  const timer=setTimeout(()=>controller.abort(),15000);
@@ -1147,10 +1172,13 @@ async function callEdgeRPC(name,params){
 }
 async function rpc(name,params){
  if(!net.client)throw Error('먼저 온라인 연결을 설정하세요.');
- if(net.edge)return callEdgeRPC(name,params);
- // 기존 배포판의 직접 RPC 방식은 명시적으로 Edge 주소가 비어 있을 때만 유지합니다.
- const {data,error}=await net.client.rpc('jenga_v1_'+name,params);
- if(error)throw Error(error.message||'Supabase 요청 실패');return data;
+ net.lastOp=name+' 요청';refreshDiagnostics();
+ try{
+  let result;
+  if(net.edge)result=await bounded(callEdgeRPC(name,params),27000,name);
+  else{const {data,error}=await boundedQuery(net.client.rpc('jenga_v1_'+name,params),15000,name);if(error)throw Error(error.message||'Supabase 요청 실패');result=data;}
+  net.lastOK=name+' 성공';net.lastOp=name+' 응답 완료';refreshDiagnostics();return result;
+ }catch(e){net.lastOp=name+' 실패';net.lastError=fmtErr(e);refreshDiagnostics();throw e;}
 }
 
 function fmtErr(e){
@@ -1181,6 +1209,11 @@ function pullChosen(){
  const i=Number(value);if(!Number.isInteger(i)||i<0||i>=blocks.length){reportPick('블록 번호가 올바르지 않습니다.',true);return;}
  return requestOnlineMove(blocks[i]);
 }
+function diagnosticText(){
+ const r=net.room;
+ return [ '버전 '+APP_REVISION,'접속 방식: '+(net.edge?'Edge Function':'직접 RPC'),'연결: '+(net.connected?'정상':'조회 확인 필요')+' / '+(net.realtime?'Realtime':'조회 동기화'), '방 단계: '+(r?.stage||'-')+' / 라운드 '+(r?.round_no??'-')+' / 턴 '+(r?.turn_no??'-'), '내 차례: '+(myTurn()?'예':'아니오')+' / 방장 제어: '+(owning()?'예':'아니오'), '확정 상태: '+(net.applied&&poseValid(r?.snapshot)?'정상':'대기/확인 필요'), '표시 블록: '+blocks.filter(b=>b.mesh.visible&&!b.removed).length+' / 54', '물리 단계: '+phase+' / '+(sameRunner()?'계산 중':'대기'), '최근 입력: '+net.lastInput,'최근 요청: '+net.lastOp,'최근 성공: '+net.lastOK,'최근 오류: '+net.lastError].join('\n');
+}
+function refreshDiagnostics(){const el=$('onlineDiagnostics');if(el)el.textContent=diagnosticText();}
 function refreshOnlinePanel(){
  if(!online()){$('onlinePanel').hidden=true;refreshBlockPicker();return;}
  const r=net.room,host=isHost(),owner=owning();
@@ -1196,8 +1229,8 @@ function refreshOnlinePanel(){
  if(!$('kickWrap').hidden){const sel=$('kickSelect'),prev=sel.value;sel.replaceChildren();for(const m of r.members){if(m.id===r.host_id)continue;const o=document.createElement('option');o.value=m.id;o.textContent=m.name;sel.append(o);}if([...sel.options].some(o=>o.value===prev))sel.value=prev;$('kickPlayer').disabled=net.command||!sel.options.length;}
  $('leaveRoom').textContent=owner?'방 종료':'나가기';$('leaveRoom').disabled=net.command;
  const current=r.members[r.turn_index]?.name||'';
- $('onlineStage').textContent=r.stage==='lobby'?'대기실 · '+r.members.length+'명 참가 · '+(r.members.length<2?'2명 이상 참가 필요':'방장이 게임 시작을 눌러 주세요'):r.stage==='starting'?'탑 초기화 중':r.stage==='moving'?current+' · 블록 추출 중':r.stage==='ready'?(canPick()?'내 차례 · 블록 클릭 또는 번호 선택':myTurn()?(net.command?'내 차례 · 선택 전송 중':'내 차례 · 서버 동기화 확인 중'):current+' 차례 · 관전 중'):r.stage==='over'?'탑 붕괴 · 게임 종료':r.stage==='complete'?'모두 안전 통과':'방 종료';
- refreshBlockPicker();
+ $('onlineStage').textContent=r.stage==='lobby'?'대기실 · '+r.members.length+'명 참가 · '+(r.members.length<2?'2명 이상 참가 필요 (두 탭이면 별도 참가 모드)':'방장이 게임 시작을 눌러 주세요'):r.stage==='starting'?'탑 초기화 중':r.stage==='moving'?current+' · 블록 추출 중':r.stage==='ready'?(canPick()?'내 차례 · 블록 클릭 또는 번호 선택':myTurn()?(net.command?'내 차례 · 선택 전송 중':'내 차례 · 서버 동기화 확인 중'):current+' 차례 · 관전 중'):r.stage==='over'?'탑 붕괴 · 게임 종료':r.stage==='complete'?'모두 안전 통과':'방 종료';
+ refreshBlockPicker();refreshDiagnostics();
  if(r.stage==='moving'&&Date.now()-Date.parse(r.updated_at)>12000&&(!owner||!net.runner))$('onlineStage').textContent='방장 연결 대기 · 같은 방 재접속 시 복구';
 }
 function copyText(value,target){
@@ -1242,8 +1275,9 @@ function rebuildForRoom(r){
 function makeRunner(r){
  if(!owning())return;
  if(r.stage==='starting'){
-  rebuildForRoom(r);net.runner={round:r.round_no,stage:'starting',started:simTime};
-  status('방장 · 탑의 균형을 맞추는 중…');return;
+  rebuildForRoom(r);setPose(settledInitialPose,true,true);phase='ready';unstableSince=null;quietSince=null;
+  net.runner={round:r.round_no,stage:'starting',started:simTime,outcome:'initial'};
+  status('초기 탑 준비 완료 · 서버 확인 중…');return;
  }
  if(r.stage==='moving'){
   if(!poseValid(r.snapshot))throw Error('복구할 확정 블록 상태가 없습니다.');
@@ -1254,17 +1288,33 @@ function makeRunner(r){
   if(phase!=='pulling')net.runner.outcome='retry';
  }
 }
-function applyRoom(r,{force=false}={}){
- if(!r||!Array.isArray(r.members)||!r.members.some(m=>m.id===net.uid))throw Error('방이 종료되었거나 참가 목록에서 제외되었습니다.');
+function normalizedRoom(raw){
+ if(typeof raw==='string'){try{raw=JSON.parse(raw)}catch{throw Error('방 응답이 JSON 형식이 아닙니다.');}}
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('방 정보가 올바르지 않습니다.');
+ const r={...raw};
+ for(const k of ['members','penalties','snapshot','frame','history','winner'])if(typeof r[k]==='string'){try{r[k]=JSON.parse(r[k])}catch{throw Error('방 데이터 '+k+' 형식 오류');}}
+ for(const k of ['round_no','turn_index','turn_no','revision']){if(r[k]===null||r[k]===undefined||r[k]===''||!Number.isSafeInteger(Number(r[k])))throw Error('방 버전/차례 정보 누락: '+k);r[k]=Number(r[k]);}
+ if(!/^[0-9A-F]{8}$/.test(r.code)||!['lobby','starting','ready','moving','over','complete','closed'].includes(r.stage)||!Array.isArray(r.members)||!r.members.length||!r.members.every(m=>typeof m.id==='string'&&typeof m.name==='string')||!r.members[r.turn_index]||typeof r.host_id!=='string'||typeof r.driver!=='string'||!Array.isArray(r.history)||!Array.isArray(r.penalties))throw Error('방 정보가 누락되었습니다. 전체 상태를 다시 조회합니다.');
+ if(['ready','moving','over','complete'].includes(r.stage)&&!poseValid(r.snapshot))throw Error('확정 블록 데이터가 누락되었습니다. 전체 상태를 다시 조회합니다.');
+ if(r.stage==='moving'){
+  r.move_block=Number(r.move_block);r.direction=Number(r.direction);
+  if(!r.move_id||raw.move_block==null||!Number.isInteger(r.move_block)||r.move_block<0||r.move_block>=54||![-1,1].includes(r.direction))throw Error('이동 정보가 누락되었습니다. 전체 상태를 다시 조회합니다.');
+  if(!poseValid(r.frame))r.frame=null;
+ }
+ return r;
+}
+function applyRoom(raw,{force=false}={}){
+ const r=normalizedRoom(raw);
+ if(!r.members.some(m=>m.id===net.uid))throw Error('방이 종료되었거나 참가 목록에서 제외되었습니다.');
  if(net.room&&r.code!==net.room.code)return;
- const old=net.room;
+ const old=net.room,previouslyApplied=net.applied;
  if(old&&Number(r.revision)<Number(old.revision))return;
- if(old&&Number(r.revision)===Number(old.revision)&&!force){net.connected=true;refreshOnlinePanel();return;}
+ if(old&&Number(r.revision)===Number(old.revision)&&!force&&net.applied){net.connected=true;net.lastRead=Date.now();refreshOnlinePanel();return;}
  const rebuild=!old||old.round_no!==r.round_no||old.stage!==r.stage&&r.stage==='lobby';
- net.room=r;net.connected=true;net.lastRead=Date.now();
+ net.applied=false;net.room=r;net.connected=true;net.lastRead=Date.now();
  if(r.stage==='closed'){detachOnline('방장이 방을 종료했습니다. 로컬 모드로 돌아갑니다.');return;}
  if(rebuild){rebuildForRoom(r);net.shown='';}
- const preserve=!!sameRunner();
+ const preserve=previouslyApplied&&!!sameRunner();
  if(!preserve){
   net.runner=null;active=null;resultBlock=null;modelFromRoom(r);
   if((r.stage==='starting'||r.stage==='moving')&&owning())makeRunner(r);
@@ -1284,35 +1334,36 @@ function applyRoom(r,{force=false}={}){
    }else{phase='spectating';status(r.stage==='lobby'?onlineBlockError(null):'탑 준비 중…');}
   }
  }
- dashboard();refreshOnlinePanel();
+ dashboard();net.applied=true;refreshOnlinePanel();
 }
 async function refreshRoom(force=false){
  if(!online()||net.readBusy)return;
  const epoch=net.epoch,code=net.room.code;net.readBusy=true;
  try{
-  const {data,error}=await net.client.from('jenga_rooms_v1').select('*').eq('code',code).maybeSingle();
+  const {data,error}=await boundedQuery(net.client.from('jenga_rooms_v1').select('*').eq('code',code).maybeSingle(),7000,'방 상태 조회');
   if(epoch!==net.epoch)return;
   if(error)throw error;
   if(!data){detachOnline('방이 없거나 참가 목록에서 제외되었습니다.');return;}
   applyRoom(data,{force});net.connected=true;net.lastRead=Date.now();refreshOnlinePanel();
- }catch(e){if(epoch===net.epoch){net.connected=false;msg(fmtErr(e),true);refreshOnlinePanel();}}
+ }catch(e){if(epoch===net.epoch){net.connected=false;net.lastError=fmtErr(e);msg('조회 연결 확인 중 · '+net.lastError,true);refreshOnlinePanel();}}
  finally{if(epoch===net.epoch)net.readBusy=false;}
 }
 function subscribeRoom(){
  const code=net.room.code,epoch=net.epoch;
  net.channel=net.client.channel('jenga-room-'+code+'-'+net.driver).on('postgres_changes',{event:'UPDATE',schema:'public',table:'jenga_rooms_v1',filter:'code=eq.'+code},p=>{
   if(epoch!==net.epoch)return;
-  try{applyRoom(p.new);net.lastRead=Date.now();}catch(e){msg(fmtErr(e),true);refreshRoom();}
+  try{applyRoom(p.new);}catch(e){net.lastError=fmtErr(e);msg('실시간 데이터 보완 중 · 전체 상태 조회',true);refreshRoom(true);}
  }).subscribe(state=>{
   if(epoch!==net.epoch)return;net.realtime=state==='SUBSCRIBED';refreshOnlinePanel();
   if(state==='SUBSCRIBED')refreshRoom();else if(['CHANNEL_ERROR','TIMED_OUT','CLOSED'].includes(state))msg('실시간 구독을 확인 중입니다. 2초 간격 조회로 계속 동기화합니다.');
  });
- net.poll=setInterval(()=>refreshRoom(),2000);refreshRoom();
+ // Realtime이 지연되거나 일부 열이 빠져도 전체 상태를 독립적으로 조회합니다.
+ net.poll=setInterval(()=>refreshRoom(),1000);refreshRoom();
 }
 function detachOnline(reason='로컬 게임 모드로 돌아왔습니다.'){
  net.epoch++;if(net.poll)clearInterval(net.poll);net.poll=null;
  if(net.channel&&net.client)net.client.removeChannel(net.channel).catch(()=>{});
- net.channel=null;net.room=null;net.runner=null;net.connected=false;net.realtime=false;net.command=false;net.pushing=false;net.readBusy=false;net.shown='';$('onlinePanel').hidden=true;$('onlineButton').textContent='온라인 멀티';$('onlineOverlay').hidden=true;
+ net.channel=null;net.room=null;net.runner=null;net.applied=false;net.connected=false;net.realtime=false;net.command=false;net.pushing=false;net.readBusy=false;net.shown='';$('onlinePanel').hidden=true;$('onlineButton').textContent='온라인 멀티';$('onlineOverlay').hidden=true;
  resetGame();setNetBusy(false);msg(reason);status(reason);$('onlineButton').title=reason;
 }
 async function enterRoom(kind){
@@ -1324,9 +1375,9 @@ async function enterRoom(kind){
   if(!name||name.length>32)throw Error('참가자 이름을 1~32자로 입력하세요.');
   if(kind==='join'&&!/^[0-9A-F]{8}$/.test(code))throw Error('8자리 영문·숫자 방 코드를 입력하세요.');
   await connectClient();safeSave('jenga-online-name-v1',name);
-  const r=await rpc(kind,kind==='create'?{p_name:name,p_driver:net.driver}:{p_code:code,p_name:name,p_driver:net.driver});
+  const r=normalizedRoom(await rpc(kind,kind==='create'?{p_name:name,p_driver:net.driver}:{p_code:code,p_name:name,p_driver:net.driver}));
   net.epoch++;net.room=null;safeSave('jenga-online-room-v1',r.code);net.shown='';$('onlineOverlay').hidden=true;$('onlineButton').textContent='온라인 방';$('onlinePenalty').value=(r.penalties?.length?r.penalties:config.penalty).join('\n');
-  $('joinCode').value=r.code;applyRoom(r);subscribeRoom();msg('방 코드 또는 초대 링크를 공유해 주세요. 방장 탭은 게임 중 계속 열어 두세요.');
+  $('joinCode').value=r.code;applyRoom(r);subscribeRoom();msg(r.members.length<2?'현재 참가자 1명 · 같은 브라우저의 두 번째 탭은 별도 참가자 모드를 선택하세요. 2명부터 시작합니다.':'방 코드 또는 초대 링크를 공유해 주세요. 방장 탭은 게임 중 계속 열어 두세요.');
   unlockAudio();
  }catch(e){connectMsg(fmtErr(e),true);}
  finally{setNetBusy(false);}
@@ -1344,9 +1395,10 @@ async function roomAction(name,args={},confirmation=''){
  finally{if(epoch===net.epoch)setNetBusy(false);}
 }
 async function requestOnlineMove(b){
+ net.lastInput=b?`${b.layer+1}층 ${b.col+1}번 선택`:'블록 없는 위치';net.lastInputAt=Date.now();refreshDiagnostics();
  const error=onlineBlockError(b);
  if(error){reportPick(error,true);return;}
- clearHover();reportPick(`${b.layer+1}층 블록 선택 · 서버 승인 요청 중…`);
+ clearHover();reportPick(`${b.layer+1}층 ${b.col+1}번 블록 · 서버 승인 요청 중…`);
  const axis=b.body.quaternion.vmult(new CANNON.Vec3(1,0,0));
  const camVec=new CANNON.Vec3(camera.position.x-b.body.position.x,0,camera.position.z-b.body.position.z);
  const dir=axis.dot(camVec)<0?-1:1;
@@ -1355,7 +1407,7 @@ async function requestOnlineMove(b){
 function shouldStep(){return !online()||!!sameRunner()&&!net.runner.outcome&&!net.runner.awaiting;}
 function pumpOnline(now){
  if(!online())return;
- if(Date.now()-net.lastRead>9000){net.connected=false;refreshOnlinePanel();}
+ if(net.connected&&Date.now()-net.lastRead>9000){net.connected=false;refreshOnlinePanel();}
  if(!sameRunner())return;
  const run=net.runner,r=net.room;
  // Boot and stable physics outcomes are sent exactly once per acknowledged request; reconnect retries the same DB move.
@@ -1386,6 +1438,8 @@ function saveConfiguredHTML(){
 }
 function initOnline(){
  const query=new URLSearchParams(location.search);
+ try{$('separateTab').checked=!!sessionStorage.getItem('jenga-tab-scope-v1');}catch{}
+ $('separateTab').onchange=()=>{try{if($('separateTab').checked)sessionStorage.setItem('jenga-tab-scope-v1',crypto.randomUUID());else sessionStorage.removeItem('jenga-tab-scope-v1');}catch{}};
  $('nickname').value=safeLoad('jenga-online-name-v1');$('joinCode').value=(query.get('room')||safeLoad('jenga-online-room-v1')).toUpperCase().slice(0,8);
  setupLocked=()=>online()||net.command;gameReady=true;
  $('supabaseDetails').open=!$('supabaseUrl').value;
@@ -1406,6 +1460,7 @@ function initOnline(){
   await roomAction('leave',{p_driver:net.driver});
  };
  $('manualRefresh').onclick=()=>refreshRoom(true);
+ $('copyDiagnostics').onclick=()=>copyText(diagnosticText(),$('onlineMessage')).catch(e=>msg(e.message,true));
  $('blockChoice').onchange=()=>refreshBlockPicker();
  $('pullChoice').onclick=pullChosen;
  if(query.has('room')){$('onlineOverlay').hidden=false;connectMsg('초대 방 코드를 불러왔습니다. 이름을 입력하고 참가하세요.');}
@@ -1442,8 +1497,8 @@ function syncBlockMeshes(dt){
 let backgroundLast=performance.now();
 function backgroundTick(now=performance.now()){
  const elapsed=Math.min(1,Math.max(0,(now-backgroundLast)/1000));backgroundLast=now;
- if(!document.hidden||!online()||!owning())return;
- if(shouldStep()&&!settingsPaused){const steps=Math.max(1,Math.floor(elapsed/STEP));for(let i=0;i<steps;i++){if(!shouldStep())break;physicsStep();}}
+ if(!online()||!owning())return;
+ if(document.hidden&&shouldStep()&&!settingsPaused){const steps=Math.max(1,Math.floor(elapsed/STEP));for(let i=0;i<steps;i++){if(!shouldStep())break;physicsStep();}}
  pumpOnline(now);
 }
 let last=performance.now(),acc=0;
