@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>3D 젠가 ONLINE — 최종 내기 당첨 · 온라인 연결 설정 (R4)</title>
+<title>3D 젠가 ONLINE — 최종 내기 당첨 · 온라인 채팅 (R5)</title>
 <style>
 :root{color-scheme:dark;--bg:#10151f;--panel:#1a2230;--line:#303c50;--muted:#aebacc;--gold:#e9bf85;--red:#ff7884;--white:#e4eaf3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f4f6fa;font:15px/1.5 system-ui,-apple-system,'Malgun Gothic',sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit;background:#273347;border:1px solid #40516a;border-radius:10px;padding:10px 14px;font-weight:700;touch-action:manipulation}button:hover{background:#35445b}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:#e9bf85;color:#21170e;border-color:#e9bf85}.primary:hover{background:#f6d6a6}.shell{max-width:1200px;margin:auto;padding:20px 20px 24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.eyebrow{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:800}h1{font-size:clamp(23px,4vw,34px);line-height:1.2;margin:4px 0}.sub{color:var(--muted);font-size:12px}.actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:12px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:10px 14px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:25px;font-variant-numeric:tabular-nums;line-height:1.25}.stat strong span{font-size:13px;color:var(--muted)}.red{color:var(--red)}.white{color:var(--white)}.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:12px}.stage{position:relative;height:clamp(470px,68vh,760px);min-width:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#344256,#131b28 72%)}#view{position:absolute;inset:0;touch-action:none}#view canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}.stageTop{position:absolute;inset:12px 12px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none;align-items:flex-start}.pill{border:1px solid #ffffff24;background:#141c2bdf;border-radius:12px;padding:9px 12px;max-width:78%;backdrop-filter:blur(8px)}.pill b{display:block;font-size:16px;color:var(--gold)}.pill small{color:#c4d0de;font-size:12px}.stageTop button{pointer-events:auto;font-size:12px}.stageBottom{position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:center;pointer-events:none}.hint{padding:7px 12px;border-radius:20px;background:#101722d9;color:#d3dbe8;font-size:12px;text-align:center}.side{display:flex;flex-direction:column;gap:10px;min-width:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.panel h2{font-size:15px;margin:0 0 9px}.panel p{font-size:13px;color:var(--muted);margin:5px 0}.legend{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:13px}.dot{width:10px;height:10px;border-radius:50%;flex:none}.legend span:last-child{margin-left:auto;color:var(--muted)}#history{list-style:none;padding:0;margin:0;max-height:270px;overflow:auto}#history li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}#history li:last-child{border:0}#history small{display:block;color:var(--muted)}.players{display:flex;flex-wrap:wrap;gap:5px}.player{border:1px solid var(--line);border-radius:7px;padding:4px 8px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.player.active{border-color:var(--gold);color:var(--gold)}.foot{color:var(--muted);font-size:12px;margin:10px 2px}.overlay{position:fixed;inset:0;z-index:20;background:#080c14cc;display:grid;place-items:center;padding:16px;backdrop-filter:blur(7px)}[hidden]{display:none!important}.modal{width:min(100%,550px);max-height:90dvh;overflow:auto;background:#1b2636;border:1px solid #43526b;border-radius:20px;padding:22px;box-shadow:0 24px 90px #0008;position:relative}.modal h2{margin:0 0 10px;font-size:23px}.modal h3{font-size:14px;margin:16px 0 7px}.modal p{color:var(--muted);margin:7px 0}.modalHead{display:flex;align-items:center;justify-content:space-between;gap:10px}.modalHead button{padding:5px 10px}.edit{display:flex;gap:7px;margin:6px 0}.edit input{flex:1;min-width:0}input,textarea{color:#f4f6fa;background:#111a28;border:1px solid #445169;border-radius:8px;padding:9px 11px;width:100%}textarea{resize:vertical;min-height:65px}.formActions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.error{color:#ff9a9a!important}.result{text-align:center;overflow:hidden;--prize:#e4eaf3;border-color:var(--prize);max-width:460px}.result .type{font-size:15px;letter-spacing:.12em;color:var(--prize);font-weight:800}.result h2{font-size:clamp(24px,6vw,36px);overflow-wrap:anywhere;color:var(--prize);margin:8px 0}.result .award{font-size:clamp(19px,5vw,27px);color:#fff;font-weight:800;overflow-wrap:anywhere}.result button{margin-top:15px;width:100%}.model3d{height:130px;display:grid;place-items:center;perspective:550px;margin:10px auto}.cube{width:132px;height:43px;position:relative;transform-style:preserve-3d;animation:spin 3s linear infinite;color:var(--prize)}.cube i{position:absolute;display:block;background:currentColor;border:1px solid #ffffff55;box-shadow:inset 0 0 15px #0003;border-radius:2px}.cube .front,.cube .back{width:132px;height:43px}.cube .front{transform:translateZ(21px)}.cube .back{transform:rotateY(180deg) translateZ(21px)}.cube .top,.cube .bottom{width:132px;height:42px}.cube .top{transform:rotateX(90deg) translateZ(21px)}.cube .bottom{transform:rotateX(-90deg) translateZ(21px);filter:brightness(.72)}.cube .left,.cube .right{width:42px;height:43px;left:45px}.cube .left{transform:rotateY(-90deg) translateZ(66px);filter:brightness(.7)}.cube .right{transform:rotateY(90deg) translateZ(66px);filter:brightness(.8)}@keyframes spin{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:21}.loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:22px;z-index:5;background:#172131;color:#c9d3e0}.loading b{color:white;font-size:19px}.loading button{margin:14px auto 0}.tag{font-size:11px;font-weight:800;color:var(--gold)}@media(max-width:800px){.shell{padding:12px}.layout{grid-template-columns:1fr}.stage{height:clamp(420px,65dvh,670px)}.side{display:grid;grid-template-columns:1fr 1fr}.side .panel:last-child{grid-column:1/-1}.stat{padding:8px 10px}.stat strong{font-size:22px}.actions button{font-size:12px;padding:8px 10px}}@media(max-width:480px){header{align-items:flex-start;flex-direction:column;gap:8px}.actions{justify-content:flex-start}.stage{height:clamp(380px,59dvh,590px)}.stat small{font-size:11px}.stat strong{font-size:20px}.stat{padding:8px}.stats{gap:5px}.side{gap:7px}.panel{padding:10px}.pill{padding:7px 9px}.pill b{font-size:14px}.pill small{font-size:11px}.hint{font-size:11px}}@media(prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-22deg) rotateY(25deg)}}
 
@@ -50,6 +50,17 @@ html.game-fullscreen .stage{height:max(340px,calc(100dvh - 172px))}
 @media(max-width:800px){.onlineOptions{grid-template-columns:1fr}.onlineTop,.onlineMiddle{gap:7px}.onlinePanel{padding:10px}.onlineActions button{padding:6px 9px}}
 @media(max-width:480px){.flowStrip{padding:7px;gap:3px}.flowStrip span{font-size:12px}.flowStrip small{font-size:9px}.guideModal{padding:15px}.roomInfo strong{font-size:18px}.onlinePanel{gap:6px}.connectButtons{grid-template-columns:1fr}}
 html.game-fullscreen .onlinePanel~.layout{min-height:0}
+
+/* 온라인 방 채팅 */
+.chatBox{display:grid;gap:7px;border-top:1px solid #40546e;padding-top:9px}
+.chatHead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.chatHead strong{font-size:13px;color:#e5ebf4}.chatHead small{color:#9fb3cb;font-size:11px}
+.chatLog{height:132px;overflow:auto;background:#101a28;border:1px solid #354862;border-radius:9px;padding:7px}
+.chatEmpty{color:#8fa3bd;font-size:12px;padding:4px}
+.chatLine{padding:3px 2px;font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+.chatLine b{color:#e9bf85;margin-right:5px}.chatLine time{color:#7186a1;font-size:10px;margin-left:5px}
+.chatForm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}.chatForm input{min-width:0;padding:7px 9px}.chatForm button{padding:7px 11px;font-size:12px}
+@media(max-width:480px){.chatLog{height:112px}.chatForm button{padding:7px 9px}}
 
 /* 5단계 온라인 연결 설정 — 원본 게임과 동일한 색상 체계 */
 .installModal{width:min(930px,calc(100vw - 28px));max-height:90dvh}
@@ -133,12 +144,13 @@ THE SOFTWARE.
 <body><main class="shell">
 <header><div><div class="eyebrow">3D JENGA · LOCAL / ONLINE</div><h1>3D 젠가 <span style="color:var(--gold)">·</span> 내기 당첨</h1><div class="sub">탑을 무너뜨린 마지막 참가자 1인만 당첨!</div></div><div class="actions"><button id="onlineButton" class="primary">온라인 멀티</button><button id="guideButton">배포 가이드</button><button id="fullscreen" type="button" aria-pressed="false">전체화면 켜기</button><button id="panMode" type="button" aria-pressed="false" title="켜면 한 손가락 또는 마우스 왼쪽 드래그로 시점을 이동합니다.">시점 이동</button><button id="sound" aria-pressed="true">소리 켜짐</button><button id="settings">게임 설정</button><button id="reset" class="primary">새로 쌓기</button></div></header>
 <section id="onlinePanel" class="onlinePanel" hidden="" aria-label="온라인 게임 방">
- <div class="onlineTop"><div class="roomInfo"><span class="onlineLabel">온라인 방 · R4</span><strong id="roomCode">--------</strong><span id="onlineRole" class="onlineChip"></span><span id="onlineRound" class="onlineChip"></span><span id="netState" class="netState"></span></div>
+ <div class="onlineTop"><div class="roomInfo"><span class="onlineLabel">온라인 방 · R5</span><strong id="roomCode">--------</strong><span id="onlineRole" class="onlineChip"></span><span id="onlineRound" class="onlineChip"></span><span id="netState" class="netState"></span></div>
  <div class="onlineActions"><button id="copyRoom">코드 복사</button><button id="copyInvite">초대 링크</button><button id="manualRefresh" title="서버 상태 다시 조회">동기화</button><button id="leaveRoom">나가기</button></div></div>
  <div class="onlineMiddle"><strong id="onlineStage" role="status"></strong><div class="onlineActions"><button id="startOnline" class="primary" hidden="">게임 시작</button><button id="backLobby" hidden="">대기실로</button><button id="reclaimHost" hidden="">방장 제어권 가져오기</button></div></div>
  <div id="onlineOptions" class="onlineOptions" hidden=""><label for="onlinePenalty">최종 내기 (줄마다 1개)</label><textarea id="onlinePenalty" rows="2"></textarea><label class="onlineCheck"><input id="onlineRandom" type="checkbox" checked=""> 시작할 때 참가자 순번 랜덤 설정</label></div>
  <div id="kickWrap" class="onlineActions" hidden=""><select id="kickSelect" aria-label="제외할 참가자"></select><button id="kickPlayer">참가자 제외</button></div>
  <div id="blockPicker" class="onlineActions blockPicker" hidden=""><label for="blockChoice">블록 선택 보조</label><select id="blockChoice" aria-label="선택할 블록"></select><button id="pullChoice" class="primary" disabled="">선택 블록 빼기</button><small>화면 클릭이 어려울 때 이용하세요.</small></div>
+ <div id="chatBox" class="chatBox" hidden="" aria-label="온라인 채팅"><div class="chatHead"><strong>방 채팅</strong><small id="chatState">실시간 대화</small></div><div id="chatLog" class="chatLog" role="log" aria-live="polite" aria-label="채팅 내용"><div class="chatEmpty">참가자와 대화를 시작해 보세요.</div></div><form id="chatForm" class="chatForm"><input id="chatInput" maxlength="240" autocomplete="off" placeholder="메시지를 입력하세요" aria-label="채팅 메시지"><button id="chatSend" class="primary" type="submit">전송</button></form></div>
  <p id="onlineMessage" class="onlineMessage" role="status" aria-live="polite"></p>
  <details class="onlineDiagnostic"><summary>온라인 오류 진단</summary><pre id="onlineDiagnostics" aria-live="off"></pre><button id="copyDiagnostics" type="button">진단 내용 복사</button></details>
 </section>
@@ -1153,9 +1165,10 @@ function physicsStep(){
 // 온라인 게임 상태: 설치 설정은 모듈 시작 시 별도로 초기화되었습니다.
 // 최초 탑 상태: 동일한 Cannon-es 초기 탑을 물리적으로 1.7167초 안정화한 54개 강체의 확정 위치·회전입니다.
 const settledInitialPose=[[-0.00047,0.49408,-1.00495,0.00016,0.00001,0.00001,1,0,1],[-0.00027,0.49389,0.00031,0.00007,-0.00015,0.00003,1,0,1],[0.00013,0.4938,1.00601,0.00005,-0.00019,-0.00002,1,0,1],[-1.00647,1.02386,0.00326,0.00009,0.70731,0.00011,0.70691,0,1],[-0.00132,1.02384,0.00268,-0.00001,0.70734,0.00013,0.70688,0,1],[1.00466,1.02392,0.00321,0,0.70707,0.00014,0.70715,0,1],[-0.00135,1.55363,-1.00195,-0.00009,0.00015,0.00008,1,0,1],[-0.00128,1.55331,0.00299,-0.00005,0.00013,0.00007,1,0,1],[-0.00112,1.55291,1.00789,0.00003,0.00013,0,1,0,1],[-1.00663,2.08308,0.00346,0.0001,0.70717,0.0001,0.70704,0,1],[-0.00145,2.08322,0.00313,0.00013,0.70718,0.00013,0.70703,0,1],[1.00359,2.08324,0.0029,0.00014,0.70717,0.00016,0.70704,0,1],[-0.0018,2.61331,-1.00131,0.00007,0.00014,0.00005,1,0,1],[-0.00153,2.61279,0.00364,0.00007,0.00013,0.00005,1,0,1],[-0.00111,2.61271,1.00869,0.00019,0.00016,0.00001,1,0,1],[-1.00677,3.14249,0.00334,0.00012,0.70726,0.00004,0.70696,0,1],[-0.00173,3.14242,0.00293,0.00009,0.70725,0.00008,0.70697,0,1],[1.00329,3.1425,0.00254,0.00006,0.70724,0.00015,0.70697,0,1],[-0.00167,3.67257,-1.00157,0.00016,0.00022,-0.00002,1,0,1],[-0.00125,3.67221,0.0034,0.00013,0.00021,-0.00004,1,0,1],[-0.00084,3.67203,1.00844,0,0.00021,-0.00005,1,0,1],[-1.00606,4.20221,0.00415,0.00016,0.70726,0.00002,0.70695,0,1],[-0.00106,4.20204,0.00374,0.00013,0.70726,0.00006,0.70695,0,1],[1.00394,4.20203,0.00331,0.0001,0.70727,0.00013,0.70694,0,1],[-0.00133,4.73225,-1.00109,0.00017,0.0002,-0.00007,1,0,1],[-0.00089,4.73189,0.00393,0.00013,0.0002,-0.00008,1,0,1],[-0.00049,4.73166,1.00897,0.00005,0.00022,-0.00008,1,0,1],[-1.00582,5.26197,0.00465,0.00017,0.70724,0.00004,0.70698,0,1],[-0.00084,5.2618,0.0041,0.00018,0.70726,0.00004,0.70695,0,1],[1.00424,5.26164,0.00372,0.00018,0.70724,0.00003,0.70697,0,1],[-0.00124,5.79207,-1.00059,0.00014,0.00022,-0.00008,1,0,1],[-0.00069,5.79177,0.00441,0.00014,0.00024,-0.00007,1,0,1],[-0.00019,5.79145,1.00948,0.00018,0.00027,-0.00008,1,0,1],[-1.00573,6.32175,0.00526,0.00023,0.7073,0.00005,0.70691,0,1],[-0.00073,6.32153,0.00466,0.00023,0.70731,0.00007,0.70691,0,1],[1.00428,6.32131,0.00415,0.00021,0.70731,0.00008,0.7069,0,1],[-0.0012,6.85171,-1.00019,0.00019,0.00027,-0.00014,1,0,1],[-0.00063,6.85132,0.00483,0.00018,0.00029,-0.00014,1,0,1],[-0.00009,6.85102,1.00983,0.00011,0.00028,-0.00014,1,0,1],[-1.00558,7.38154,0.00568,0.00023,0.70729,0.00005,0.70692,0,1],[-0.00059,7.38127,0.00509,0.00023,0.7073,0.00003,0.70691,0,1],[1.00445,7.381,0.00453,0.00023,0.70731,0.00003,0.7069,0,1],[-0.00115,7.91163,-0.99968,0.00018,0.00029,-0.00014,1,0,1],[-0.00054,7.91125,0.00535,0.00018,0.0003,-0.00014,1,0,1],[0.00006,7.91088,1.01038,0.00019,0.00031,-0.00013,1,0,1],[-1.00558,8.44145,0.00624,0.00023,0.70732,0.00005,0.7069,0,1],[-0.00058,8.44121,0.00564,0.00024,0.70732,0.00002,0.70689,0,1],[1.00442,8.44091,0.00506,0.00025,0.70732,0.00001,0.70689,0,1],[-0.00141,8.97151,-0.9994,0.00019,0.00028,-0.00015,1,0,1],[-0.00081,8.97113,0.00561,0.00019,0.00029,-0.00015,1,0,1],[-0.00022,8.97075,1.01063,0.00019,0.00028,-0.00015,1,0,1],[-1.0047,9.50143,0.00624,0.00024,0.70732,0.00003,0.7069,0,1],[0.00031,9.50113,0.00565,0.00024,0.70731,0.00003,0.7069,0,1],[1.00561,9.50084,0.00513,0.00024,0.70731,0.00003,0.7069,0,1]];
-const APP_REVISION='2026.12.24-R4';
+const APP_REVISION='2026.12.24-R5';
 const net={client:null,uid:null,driver:crypto.randomUUID?crypto.randomUUID():([1e7]+-1e3+-4e3+-8e3+-1e11).replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16)),
  room:null,channel:null,poll:null,connected:false,realtime:false,command:false,pushing:false,nextPush:0,runner:null,shown:'',epoch:0,readBusy:false,lastRead:0,applied:false,authScope:'',lastOp:'-',lastError:'-',lastOK:'-',lastInput:'-',lastInputAt:0};
+let chatMessages=[];
 const online=()=>!!net.room;
 const owning=()=>online()&&net.room.host_id===net.uid&&net.room.driver===net.driver;
 const isHost=()=>online()&&net.room.host_id===net.uid;
@@ -1167,6 +1180,42 @@ const safeLoad=(k,f='')=>{try{return localStorage.getItem(k)||f}catch{return f}}
 const safeSave=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const msg=(text,bad=false)=>{const el=$('onlineMessage');el.textContent=text;el.classList.toggle('error',bad);};
 const connectMsg=(text,bad=false)=>{const el=$('connectMessage');el.textContent=text;el.classList.toggle('error',bad);};
+function chatKey(code){return 'jenga-chat-v1-'+String(code||'').toUpperCase();}
+function saveChat(){if(!net.room)return;try{localStorage.setItem(chatKey(net.room.code),JSON.stringify(chatMessages.slice(-80)));}catch{}}
+function renderChat(){
+ const box=$('chatBox'),log=$('chatLog');if(!box||!log)return;
+ box.hidden=!online();log.replaceChildren();
+ if(!chatMessages.length){const empty=document.createElement('div');empty.className='chatEmpty';empty.textContent='참가자와 대화를 시작해 보세요.';log.append(empty);return;}
+ for(const item of chatMessages.slice(-80)){
+  const line=document.createElement('div'),name=document.createElement('b'),time=document.createElement('time'),body=document.createElement('span');
+  line.className='chatLine';name.textContent=item.name||'참가자';body.textContent=item.text;time.textContent=new Date(Number(item.ts)||Date.now()).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'});line.append(name,body,time);log.append(line);
+ }
+ log.scrollTop=log.scrollHeight;
+}
+function loadChat(code){
+ chatMessages=[];try{const saved=JSON.parse(localStorage.getItem(chatKey(code))||'[]');if(Array.isArray(saved))chatMessages=saved.filter(x=>x&&typeof x.text==='string').slice(-80);}catch{}
+ renderChat();
+}
+function appendChat(payload){
+ if(!payload||typeof payload.text!=='string')return;
+ const text=payload.text.trim().slice(0,240);if(!text)return;
+ const item={id:String(payload.id||''),uid:String(payload.uid||''),name:String(payload.name||'참가자').slice(0,32),text,ts:Number(payload.ts)||Date.now()};
+ if(item.id&&chatMessages.some(x=>x.id===item.id))return;
+ chatMessages.push(item);chatMessages=chatMessages.slice(-80);saveChat();renderChat();
+}
+async function sendChat(){
+ const input=$('chatInput');if(!online()||!net.channel||!input)return;
+ const text=input.value.trim().slice(0,240);if(!text)return;
+ const sender=net.room.members.find(m=>m.id===net.uid)?.name||'참가자';
+ const payload={id:(crypto.randomUUID?crypto.randomUUID():String(Date.now())+'-'+Math.random()),uid:net.uid,name:sender,text,ts:Date.now()};
+ input.value='';
+ try{
+  const result=await net.channel.send({type:'broadcast',event:'chat',payload});
+  if(result&&result!=='ok'&&result.status&&result.status!=='ok')throw Error('채팅 전송 실패');
+  // self:true가 꺼진 환경에서도 보낸 사람에게 즉시 표시합니다. 중복은 id로 제거합니다.
+  appendChat(payload);
+ }catch(e){input.value=text;msg('채팅을 보내지 못했습니다. 실시간 연결을 확인하세요.',true);}
+}
 function setNetBusy(v){net.command=v;for(const id of ['createRoom','joinRoom','startOnline','backLobby','reclaimHost','kickPlayer','leaveRoom'])$(id).disabled=v;refreshOnlinePanel();}
 async function connectClient(){
  const {url,key,edge}=getCredentials();
@@ -1260,9 +1309,9 @@ function diagnosticText(){
 }
 function refreshDiagnostics(){const el=$('onlineDiagnostics');if(el)el.textContent=diagnosticText();}
 function refreshOnlinePanel(){
- if(!online()){$('onlinePanel').hidden=true;refreshBlockPicker();return;}
+ if(!online()){$('onlinePanel').hidden=true;$('chatBox').hidden=true;refreshBlockPicker();return;}
  const r=net.room,host=isHost(),owner=owning();
- $('onlinePanel').hidden=false;$('roomCode').textContent=r.code;$('onlineRole').textContent=host?(owner?'방장':'방장 · 다른 탭 제어 중'):'참가자';$('onlineRound').textContent=r.round_no?'라운드 '+r.round_no:'대기실';
+ $('onlinePanel').hidden=false;$('chatBox').hidden=false;$('chatState').textContent=net.realtime?'실시간 연결':'연결 확인 중';$('chatInput').disabled=!net.realtime;$('chatSend').disabled=!net.realtime;$('roomCode').textContent=r.code;$('onlineRole').textContent=host?(owner?'방장':'방장 · 다른 탭 제어 중'):'참가자';$('onlineRound').textContent=r.round_no?'라운드 '+r.round_no:'대기실';
  $('netState').textContent=net.connected?(net.realtime?'실시간 연결':'조회 연결'):'연결 확인 중';
  $('netState').classList.toggle('netbad',!net.connected);
  $('startOnline').hidden=!owner||!['lobby','over','complete'].includes(r.stage);$('startOnline').disabled=net.command||r.members.length<2;
@@ -1357,6 +1406,7 @@ function applyRoom(raw,{force=false}={}){
  if(old&&Number(r.revision)===Number(old.revision)&&!force&&net.applied){net.connected=true;net.lastRead=Date.now();refreshOnlinePanel();return;}
  const rebuild=!old||old.round_no!==r.round_no||old.stage!==r.stage&&r.stage==='lobby';
  net.applied=false;net.room=r;net.connected=true;net.lastRead=Date.now();
+ if(!old||old.code!==r.code)loadChat(r.code);
  if(r.stage==='closed'){detachOnline('방장이 방을 종료했습니다. 로컬 모드로 돌아갑니다.');return;}
  if(rebuild){rebuildForRoom(r);net.shown='';}
  const preserve=previouslyApplied&&!!sameRunner();
@@ -1395,7 +1445,9 @@ async function refreshRoom(force=false){
 }
 function subscribeRoom(){
  const code=net.room.code,epoch=net.epoch;
- net.channel=net.client.channel('jenga-room-'+code+'-'+net.driver).on('postgres_changes',{event:'UPDATE',schema:'public',table:'jenga_rooms_v1',filter:'code=eq.'+code},p=>{
+ net.channel=net.client.channel('jenga-room-'+code+'-'+net.driver,{config:{broadcast:{self:true}}}).on('broadcast',{event:'chat'},p=>{
+  if(epoch!==net.epoch)return;appendChat(p.payload);
+ }).on('postgres_changes',{event:'UPDATE',schema:'public',table:'jenga_rooms_v1',filter:'code=eq.'+code},p=>{
   if(epoch!==net.epoch)return;
   try{applyRoom(p.new);}catch(e){net.lastError=fmtErr(e);msg('실시간 데이터 보완 중 · 전체 상태 조회',true);refreshRoom(true);}
  }).subscribe(state=>{
@@ -1406,9 +1458,9 @@ function subscribeRoom(){
  net.poll=setInterval(()=>refreshRoom(),1000);refreshRoom();
 }
 function detachOnline(reason='로컬 게임 모드로 돌아왔습니다.'){
- pendingSelection=null;net.epoch++;if(net.poll)clearInterval(net.poll);net.poll=null;
+ pendingSelection=null;chatMessages=[];renderChat();net.epoch++;if(net.poll)clearInterval(net.poll);net.poll=null;
  if(net.channel&&net.client)net.client.removeChannel(net.channel).catch(()=>{});
- net.channel=null;net.room=null;net.runner=null;net.applied=false;net.connected=false;net.realtime=false;net.command=false;net.pushing=false;net.readBusy=false;net.shown='';$('onlinePanel').hidden=true;$('onlineButton').textContent='온라인 멀티';$('onlineOverlay').hidden=true;
+ net.channel=null;net.room=null;net.runner=null;net.applied=false;net.connected=false;net.realtime=false;net.command=false;net.pushing=false;net.readBusy=false;net.shown='';$('onlinePanel').hidden=true;$('chatBox').hidden=true;$('onlineButton').textContent='온라인 멀티';$('onlineOverlay').hidden=true;
  resetGame();setNetBusy(false);msg(reason);status(reason);$('onlineButton').title=reason;
 }
 async function enterRoom(kind){
@@ -1511,6 +1563,8 @@ function initOnline(){
  $('copyDiagnostics').onclick=()=>copyText(diagnosticText(),$('onlineMessage')).catch(e=>msg(e.message,true));
  $('blockChoice').onchange=()=>{refreshBlockPicker();clearHover();updateSelectionVisual(performance.now());};
  $('pullChoice').onclick=pullChosen;
+ $('chatForm').onsubmit=e=>{e.preventDefault();sendChat();};
+ $('chatInput').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendChat();}};
  if(query.has('room')){$('onlineOverlay').hidden=false;connectMsg('초대 방 코드를 불러왔습니다. 이름을 입력하고 참가하세요.');}
 }
 
